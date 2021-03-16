@@ -130,3 +130,70 @@ WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
 You should consider upgrading via the 'C:\Program Files\Python39\python.exe -m pip install --upgrade pip' command.
 ```
 **Note: The warnings in the above output can be ignored**
+
+### Tester 2: Vasant Kumar
+### OS: Windows 10
+### Date: 03/17/2021
+
+## Prerequisites
+- Python pre installed
+
+## Clone repository
+- Using: https://github.com/ayush4921/pygetpapers
+
+## Install pygetpapers by running command on commandline `python -m pip install git+git://github.com/petermr/pygetpapers` 
+
+### Result
+
+```
+C:\Users\vasan>pip3 install git+git://github.com/ayush4921/pygetpapers.git
+Collecting git+git://github.com/ayush4921/pygetpapers.git
+  Cloning git://github.com/ayush4921/pygetpapers.git to c:\users\vasan\appdata\local\temp\pip-req-build-4lhdpcvz
+Collecting requests
+  Downloading requests-2.25.1-py2.py3-none-any.whl (61 kB)
+     |████████████████████████████████| 61 kB 170 kB/s
+Requirement already satisfied: pandas_read_xml in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pipreqs==0.0.1) (0.0.9)
+Requirement already satisfied: pandas in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pipreqs==0.0.1) (1.2.0)
+Requirement already satisfied: lxml in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pipreqs==0.0.1) (4.6.2)
+Requirement already satisfied: chromedriver_autoinstaller in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pipreqs==0.0.1) (0.2.2)
+Collecting xmltodict
+  Using cached xmltodict-0.12.0-py2.py3-none-any.whl (9.2 kB)
+Requirement already satisfied: selenium in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pipreqs==0.0.1) (3.12.0)
+Collecting chardet<5,>=3.0.2
+  Downloading chardet-4.0.0-py2.py3-none-any.whl (178 kB)
+     |████████████████████████████████| 178 kB 285 kB/s
+Collecting urllib3<1.27,>=1.21.1
+  Downloading urllib3-1.26.4-py2.py3-none-any.whl (153 kB)
+     |████████████████████████████████| 153 kB 819 kB/s
+Collecting certifi>=2017.4.17
+  Using cached certifi-2020.12.5-py2.py3-none-any.whl (147 kB)
+Collecting idna<3,>=2.5
+  Downloading idna-2.10-py2.py3-none-any.whl (58 kB)
+     |████████████████████████████████| 58 kB 896 kB/s
+Collecting zipfile36
+  Using cached zipfile36-0.1.3-py3-none-any.whl (20 kB)
+Collecting distlib
+  Using cached distlib-0.3.1-py2.py3-none-any.whl (335 kB)
+Requirement already satisfied: pyarrow in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pandas_read_xml->pipreqs==0.0.1) (3.0.0)
+Collecting numpy>=1.16.5
+  Using cached numpy-1.20.1-cp39-cp39-win_amd64.whl (13.7 MB)
+Requirement already satisfied: pytz>=2017.3 in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pandas->pipreqs==0.0.1) (2021.1)
+Requirement already satisfied: python-dateutil>=2.7.3 in c:\users\vasan\appdata\roaming\python\python39\site-packages (from pandas->pipreqs==0.0.1) (2.8.1)
+Requirement already satisfied: six>=1.5 in c:\users\vasan\appdata\roaming\python\python39\site-packages (from python-dateutil>=2.7.3->pandas->pipreqs==0.0.1) (1.15.0)
+Using legacy 'setup.py install' for pipreqs, since package 'wheel' is not installed.
+Installing collected packages: chardet, urllib3, certifi, idna, requests, xmltodict, pipreqs, zipfile36, distlib, numpy
+    Running setup.py install for pipreqs ... done
+Successfully installed certifi-2020.12.5 chardet-4.0.0 distlib-0.3.1 idna-2.10 numpy-1.20.1 pipreqs-0.0.1 requests-2.25.1 urllib3-1.26.4 xmltodict-0.12.0 zipfile36-0.1.3
+WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
+You should consider upgrading via the 'c:\users\vasan\appdata\local\programs\python\python39\python.exe -m pip install --upgrade pip' command.
+```
+
+### Check your installation using `pygetpapers -help` on commandline.
+
+```
+C:\Users\vasan>pygetpapers -help
+usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-p FROMPICKLE] [-m] [-j] [-c] [-u UPDATE]
+                   [--api | --webscraping] [--onlyresearcharticles | --onlypreprints | --onlyreviews]
+pygetpapers: error: argument -h/--help: ignored explicit argument 'elp'
+```
+
