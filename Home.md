@@ -1,7 +1,8 @@
 Initially this is for alpha testing pygetpapers, and we expect that formal documentation, feedback and tutorials will follow.
 
 The current README 2021-03 outlines tests needed:
-##Documentation
+
+## Documentation
 * WHAT is the purpose of pygetpapers?
 
 * HOW does pygetpapers work?
