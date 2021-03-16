@@ -30,3 +30,48 @@ optional arguments:
   --onlypreprints       Get only preprints (Only works with --webscraping)
   --onlyreviews         Get only review papers (Only works with --webscraping)
 ```
+
+### style
+Avoid conversational style:
+```
+Add the query you want to search for. Enclose the query in quotes.
+```
+change to:
+```
+query string transmitted to repository API. Repository-dependent (see examples). May need nested quoting (platform dependent)
+```
+
+be precise. And concise. Avoid "add the", 
+```
+Add the output directory url. Default is the current working directory.
+```
+This is not a URL - it is a directory. Does it create a new directory?
+```
+output directory (Default: current working directory)
+```
+
+
+## -q Query
+* What is the format of this query?
+* does it depend on the target repository
+* does it depend on operating system?
+* what type of quotes?
+
+### Examples
+Essential to give examples. This was a major problem with `getpapers`
+
+## -k Limit
+
+```
+maximum number of hits (default: 100)
+```
+
+## -v --onlyquery
+What does "makes the query" mean? (The user makes the query)
+
+## -p FROMPICKLE, --frompickle FROMPICKLE
+
+                        Reads the picke and makes the xml files. Takes the path to the pickle as the
+                        input
+*MUST change this option from `-p` as that is used for `--pdf` by getpapers. Be consistent.
+
