@@ -80,6 +80,10 @@ What does "makes the query" mean? (The user makes the query). Does it mean "subm
 ** MUST change this option from `-p` as that is used for `--pdf` by getpapers. Be consistent.**
 
 What is "the picke" (assume "pickle"). Is there one? or many? what is its purpose? What is its content? What is its name and where is it located? (You may describe the content later)
+Does this mean:
+```
+Reads a per-project metadata file (FROMPICKLE) and downloads any 
+```
 
 ##   -m, --makepdf         Also makes pdf files for the papers. Works only with --api method.
 
@@ -90,6 +94,33 @@ What does "make pdfs" mean? I think it means "downloads PDFs".
 ## --webscraping
 
 We should not be using Webscraping unless it is consistent with EPMC terms and conditions.
+
+** PLEASE OUTLINE WHAT THIS ACTUALLY DOES AND WHY BEFORE IT IS DEPLOYED.**
+
+## --api 
+
+This should have the name of the repository as an argument, e.g. `--api crossref` . I do not understand how it is used at the moment.
+
+## -j and -c
+```
+-j, --makejson        Also makes json files for the papers. Works only with --api method.
+-c, --makecsv         Also makes csv files for the papers. Works only with --api method.
+```
+What are these files?
+
+Is this what you mean?
+```
+-c record per-document metadata as CSV`
+-j record per-document metadata as JSON`
+```
+
+
+## -u UPDATE, --update UPDATE
+```
+                        Updates the corpus by downloading new papers. Requires -k or --limit and -q or
+                        --query to be given. Takes the path to the pickle as the input
+```
+Why does it require `-k` (this has a default)?
 
 
 
