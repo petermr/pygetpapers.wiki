@@ -59,7 +59,12 @@ General Options:
   --use-feature <feature>     Enable new functionality, that may be backward incompatible.
   --use-deprecated <feature>  Enable deprecated functionality, that will be removed in the future.
 ```
-## download pygetpapers by giving a single command `python -m pip install git+git://github.com/petermr/pygetpapers` or `-m pip install --upgrade pip'` in command promt
+## download pygetpapers |
+give a single command 
+`python -m pip install git+git://github.com/petermr/pygetpapers`
+ or
+ `-m pip install --upgrade pip'` 
+at command prompt
 You've successfully configured if you get the following output:
 ```
 Defaulting to user installation because normal site-packages is not writeable
@@ -131,6 +136,9 @@ You should consider upgrading via the 'C:\Program Files\Python39\python.exe -m p
 ```
 **Note: The warnings in the above output can be ignored**
 
+PMR> Good
+Have you tested it works?
+
 ### Tester 2: Vasant Kumar
 ### OS: Windows 10
 ### Date: 03/17/2021
@@ -189,6 +197,8 @@ You should consider upgrading via the 'c:\users\vasan\appdata\local\programs\pyt
 ```
 
 ### Check your installation using `pygetpapers -help` on commandline.
+
+PMR> This is wrong (use `--help`)
 
 ```
 C:\Users\vasan>pygetpapers -help
