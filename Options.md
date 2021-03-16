@@ -42,6 +42,8 @@ query string transmitted to repository API. Repository-dependent (see examples).
 ```
 
 be precise. And concise. Avoid "add the", 
+
+## -o --outdir
 ```
 Add the output directory url. Default is the current working directory.
 ```
@@ -49,7 +51,7 @@ This is not a URL - it is a directory. Does it create a new directory?
 ```
 output directory (Default: current working directory)
 ```
-
+What is in this directory? (Maybe defer to architecture discussion).
 
 ## -q Query
 * What is the format of this query?
@@ -67,11 +69,27 @@ maximum number of hits (default: 100)
 ```
 
 ## -v --onlyquery
-What does "makes the query" mean? (The user makes the query)
+What does "makes the query" mean? (The user makes the query). Does it mean "submit the query"? If so what is different from `-q` with `-n`?
+"Stores the result". What result? Stores it where? 
+
 
 ## -p FROMPICKLE, --frompickle FROMPICKLE
 
                         Reads the picke and makes the xml files. Takes the path to the pickle as the
                         input
-*MUST change this option from `-p` as that is used for `--pdf` by getpapers. Be consistent.
+** MUST change this option from `-p` as that is used for `--pdf` by getpapers. Be consistent.**
+
+What is "the picke" (assume "pickle"). Is there one? or many? what is its purpose? What is its content? What is its name and where is it located? (You may describe the content later)
+
+##   -m, --makepdf         Also makes pdf files for the papers. Works only with --api method.
+
+This should be `-p` for compatibility.
+
+What does "make pdfs" mean? I think it means "downloads PDFs".
+
+## --webscraping
+
+We should not be using Webscraping unless it is consistent with EPMC terms and conditions.
+
+
 
