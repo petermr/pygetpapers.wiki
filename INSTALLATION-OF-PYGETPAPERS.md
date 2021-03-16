@@ -1,0 +1,132 @@
+# How to install pygetpapers on **Windows**?
+### Tester 1: Talha Hasan
+### OS: Windows 10
+### Date: 03/17/2021
+
+## Prerequisites
+- Clone repositories: https://github.com/ayush4921/pygetpapers
+## Open `command promt`
+## check for pip by giving command `pip`
+You've configured pip if you get the following output:
+```
+Usage:
+  pip <command> [options]
+
+Commands:
+  install                     Install packages.
+  download                    Download packages.
+  uninstall                   Uninstall packages.
+  freeze                      Output installed packages in requirements format.
+  list                        List installed packages.
+  show                        Show information about installed packages.
+  check                       Verify installed packages have compatible dependencies.
+  config                      Manage local and global configuration.
+  search                      Search PyPI for packages.
+  cache                       Inspect and manage pip's wheel cache.
+  wheel                       Build wheels from your requirements.
+  hash                        Compute hashes of package archives.
+  completion                  A helper command used for command completion.
+  debug                       Show information useful for debugging.
+  help                        Show help for commands.
+
+General Options:
+  -h, --help                  Show help.
+  --isolated                  Run pip in an isolated mode, ignoring environment variables and user configuration.
+  -v, --verbose               Give more output. Option is additive, and can be used up to 3 times.
+  -V, --version               Show version and exit.
+  -q, --quiet                 Give less output. Option is additive, and can be used up to 3 times (corresponding to
+                              WARNING, ERROR, and CRITICAL logging levels).
+  --log <path>                Path to a verbose appending log.
+  --no-input                  Disable prompting for input.
+  --proxy <proxy>             Specify a proxy in the form [user:passwd@]proxy.server:port.
+  --retries <retries>         Maximum number of retries each connection should attempt (default 5 times).
+  --timeout <sec>             Set the socket timeout (default 15 seconds).
+  --exists-action <action>    Default action when a path already exists: (s)witch, (i)gnore, (w)ipe, (b)ackup,
+                              (a)bort.
+  --trusted-host <hostname>   Mark this host or host:port pair as trusted, even though it does not have valid or any
+                              HTTPS.
+  --cert <path>               Path to alternate CA bundle.
+  --client-cert <path>        Path to SSL client certificate, a single file containing the private key and the
+                              certificate in PEM format.
+  --cache-dir <dir>           Store the cache data in <dir>.
+  --no-cache-dir              Disable the cache.
+  --disable-pip-version-check
+                              Don't periodically check PyPI to determine whether a new version of pip is available for
+                              download. Implied with --no-index.
+  --no-color                  Suppress colored output
+  --no-python-version-warning
+                              Silence deprecation warnings for upcoming unsupported Pythons.
+  --use-feature <feature>     Enable new functionality, that may be backward incompatible.
+  --use-deprecated <feature>  Enable deprecated functionality, that will be removed in the future.
+```
+## download pygetpapers by giving a single command `python -m pip install git+git://github.com/petermr/pygetpapers` or `-m pip install --upgrade pip'` in command promt
+You've successfully configured if you get the following output:
+```
+Defaulting to user installation because normal site-packages is not writeable
+Collecting git+git://github.com/petermr/pygetpapers
+  Cloning git://github.com/petermr/pygetpapers to c:\users\talha\appdata\local\temp\pip-req-build-436dy2hn
+Collecting requests
+  Downloading requests-2.25.1-py2.py3-none-any.whl (61 kB)
+     |████████████████████████████████| 61 kB 163 kB/s
+Collecting pandas_read_xml
+  Downloading pandas_read_xml-0.0.9-py3-none-any.whl (6.2 kB)
+Collecting pandas
+  Downloading pandas-1.2.3-cp39-cp39-win_amd64.whl (9.3 MB)
+     |████████████████████████████████| 9.3 MB 469 kB/s
+Collecting lxml
+  Downloading lxml-4.6.2-cp39-cp39-win_amd64.whl (3.5 MB)
+     |████████████████████████████████| 3.5 MB 187 kB/s
+Collecting chromedriver_autoinstaller
+  Downloading chromedriver_autoinstaller-0.2.2-py3-none-any.whl (5.9 kB)
+Collecting xmltodict
+  Downloading xmltodict-0.12.0-py2.py3-none-any.whl (9.2 kB)
+Collecting selenium
+  Downloading selenium-3.141.0-py2.py3-none-any.whl (904 kB)
+     |████████████████████████████████| 904 kB 123 kB/s
+Collecting certifi>=2017.4.17
+  Downloading certifi-2020.12.5-py2.py3-none-any.whl (147 kB)
+     |████████████████████████████████| 147 kB 204 kB/s
+Collecting idna<3,>=2.5
+  Downloading idna-2.10-py2.py3-none-any.whl (58 kB)
+     |████████████████████████████████| 58 kB 273 kB/s
+Collecting urllib3<1.27,>=1.21.1
+  Downloading urllib3-1.26.4-py2.py3-none-any.whl (153 kB)
+     |████████████████████████████████| 153 kB 312 kB/s
+Collecting chardet<5,>=3.0.2
+  Downloading chardet-4.0.0-py2.py3-none-any.whl (178 kB)
+     |████████████████████████████████| 178 kB 297 kB/s
+Collecting pyarrow
+  Downloading pyarrow-3.0.0-cp39-cp39-win_amd64.whl (12.6 MB)
+     |████████████████████████████████| 12.6 MB 285 kB/s
+Collecting zipfile36
+  Downloading zipfile36-0.1.3-py3-none-any.whl (20 kB)
+Collecting distlib
+  Downloading distlib-0.3.1-py2.py3-none-any.whl (335 kB)
+     |████████████████████████████████| 335 kB 80 kB/s
+Collecting pytz>=2017.3
+  Downloading pytz-2021.1-py2.py3-none-any.whl (510 kB)
+     |████████████████████████████████| 510 kB 344 kB/s
+Collecting python-dateutil>=2.7.3
+  Downloading python_dateutil-2.8.1-py2.py3-none-any.whl (227 kB)
+     |████████████████████████████████| 227 kB 364 kB/s
+Collecting numpy>=1.16.5
+  Downloading numpy-1.20.1-cp39-cp39-win_amd64.whl (13.7 MB)
+     |████████████████████████████████| 13.7 MB 344 kB/s
+Collecting six>=1.5
+  Downloading six-1.15.0-py2.py3-none-any.whl (10 kB)
+Using legacy 'setup.py install' for pygetpapers, since package 'wheel' is not installed.
+Installing collected packages: certifi, idna, urllib3, chardet, requests, numpy, pyarrow, xmltodict, zipfile36, pytz, six, python-dateutil, pandas, distlib, pandas-read-xml, lxml, chromedriver-autoinstaller, selenium, pygetpapers
+  WARNING: The script chardetect.exe is installed in 'C:\Users\talha\AppData\Roaming\Python\Python39\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script f2py.exe is installed in 'C:\Users\talha\AppData\Roaming\Python\Python39\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script plasma_store.exe is installed in 'C:\Users\talha\AppData\Roaming\Python\Python39\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script chromedriver-path.exe is installed in 'C:\Users\talha\AppData\Roaming\Python\Python39\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+    Running setup.py install for pygetpapers ... done
+Successfully installed certifi-2020.12.5 chardet-4.0.0 chromedriver-autoinstaller-0.2.2 distlib-0.3.1 idna-2.10 lxml-4.6.2 numpy-1.20.1 pandas-1.2.3 pandas-read-xml-0.0.9 pyarrow-3.0.0 pygetpapers-0.0.1 python-dateutil-2.8.1 pytz-2021.1 requests-2.25.1 selenium-3.141.0 six-1.15.0 urllib3-1.26.4 xmltodict-0.12.0 zipfile36-0.1.3
+WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
+You should consider upgrading via the 'C:\Program Files\Python39\python.exe -m pip install --upgrade pip' command.
+```
+**Note: The warnings in the above output can be ignored**
