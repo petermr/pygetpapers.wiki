@@ -207,13 +207,13 @@ usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-p FROMPICKLE] [
 pygetpapers: error: argument -h/--help: ignored explicit argument 'elp'
 ```
 
-###Tester 3: Kanishka Parashar
-###OS: Windows 10
-###Date: 17/03/2021
+### Tester 3: Kanishka Parashar
+### OS: Windows 10
+### Date: 17/03/2021
 
-##Open command promt
-##Clone repositories: https://github.com/ayush4921/pygetpapers by giving git clone command in cmd
-##Check for pip by giving command 'pip' 
+## Open command promt
+## Clone repositories: https://github.com/ayush4921/pygetpapers by giving git clone command in cmd
+## Check for pip by giving command 'pip' 
 You will see:
 Usage:
   pip <command> [options]
