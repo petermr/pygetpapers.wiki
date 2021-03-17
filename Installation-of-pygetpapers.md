@@ -215,7 +215,7 @@ pygetpapers: error: argument -h/--help: ignored explicit argument 'elp'
 ## Clone repositories: https://github.com/ayush4921/pygetpapers by giving git clone command in cmd
 ## Check for pip by giving command 'pip' 
 You will see:
-
+```
 Usage:
   pip <command> [options]
 
@@ -266,9 +266,13 @@ General Options:
   --use-feature <feature>     Enable new functionality, that may be backward incompatible.
   --use-deprecated <feature>  Enable deprecated functionality, that will be removed in the future.
 
+```
+
 ## Download pygetpapers by command: `python -m pip install git+git://github.com/petermr/pygetpapers`
 
 ## This will appear:
+
+```
 C:\Users\HP PC>python -m pip install git+git://github.com/petermr/pygetpapers
 Collecting git+git://github.com/petermr/pygetpapers
   Cloning git://github.com/petermr/pygetpapers to c:\users\hp pc\appdata\local\temp\pip-req-build-6zl7oaza
@@ -296,9 +300,11 @@ Installing collected packages: pygetpapers
 Successfully installed pygetpapers-0.0.1
 WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
 You should consider upgrading via the 'C:\Users\HP PC\AppData\Local\Programs\Python\Python39\python.exe -m pip install --upgrade pip' command.
+```
 
 ## Check for installation of pygetpapers by giving command 'pygetpapers --help' in commandline.
 C:\Users\HP PC>pygetpapers --help
+```
 usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-f FROMPICKLE] [-p] [-j] [-c] [-u UPDATE]
 
 Welcome to Pygetpapers. -h or --help for help
@@ -324,4 +330,5 @@ optional arguments:
                         Updates the corpus by downloading new papers. Requires -k or --limit (If not provided, default
                         will be used) and -q or --query (must be provided) to be given. Takes the path to the pickle
                         as the input.
+```
 
