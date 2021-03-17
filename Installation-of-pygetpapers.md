@@ -207,3 +207,120 @@ usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-p FROMPICKLE] [
 pygetpapers: error: argument -h/--help: ignored explicit argument 'elp'
 ```
 
+###Tester 3: Kanishka Parashar
+###OS: Windows 10
+###Date: 17/03/2021
+
+##Open command promt
+##Clone repositories: https://github.com/ayush4921/pygetpapers by giving git clone command in cmd
+##Check for pip by giving command 'pip' 
+You will see:
+Usage:
+  pip <command> [options]
+
+Commands:
+  install                     Install packages.
+  download                    Download packages.
+  uninstall                   Uninstall packages.
+  freeze                      Output installed packages in requirements format.
+  list                        List installed packages.
+  show                        Show information about installed packages.
+  check                       Verify installed packages have compatible dependencies.
+  config                      Manage local and global configuration.
+  search                      Search PyPI for packages.
+  cache                       Inspect and manage pip's wheel cache.
+  wheel                       Build wheels from your requirements.
+  hash                        Compute hashes of package archives.
+  completion                  A helper command used for command completion.
+  debug                       Show information useful for debugging.
+  help                        Show help for commands.
+
+General Options:
+  -h, --help                  Show help.
+  --isolated                  Run pip in an isolated mode, ignoring environment variables and user configuration.
+  -v, --verbose               Give more output. Option is additive, and can be used up to 3 times.
+  -V, --version               Show version and exit.
+  -q, --quiet                 Give less output. Option is additive, and can be used up to 3 times (corresponding to
+                              WARNING, ERROR, and CRITICAL logging levels).
+  --log <path>                Path to a verbose appending log.
+  --no-input                  Disable prompting for input.
+  --proxy <proxy>             Specify a proxy in the form [user:passwd@]proxy.server:port.
+  --retries <retries>         Maximum number of retries each connection should attempt (default 5 times).
+  --timeout <sec>             Set the socket timeout (default 15 seconds).
+  --exists-action <action>    Default action when a path already exists: (s)witch, (i)gnore, (w)ipe, (b)ackup,
+                              (a)bort.
+  --trusted-host <hostname>   Mark this host or host:port pair as trusted, even though it does not have valid or any
+                              HTTPS.
+  --cert <path>               Path to alternate CA bundle.
+  --client-cert <path>        Path to SSL client certificate, a single file containing the private key and the
+                              certificate in PEM format.
+  --cache-dir <dir>           Store the cache data in <dir>.
+  --no-cache-dir              Disable the cache.
+  --disable-pip-version-check
+                              Don't periodically check PyPI to determine whether a new version of pip is available for
+                              download. Implied with --no-index.
+  --no-color                  Suppress colored output
+  --no-python-version-warning
+                              Silence deprecation warnings for upcoming unsupported Pythons.
+  --use-feature <feature>     Enable new functionality, that may be backward incompatible.
+  --use-deprecated <feature>  Enable deprecated functionality, that will be removed in the future.
+
+##Download pygetpapers by command: `python -m pip install git+git://github.com/petermr/pygetpapers`
+
+This will appear:
+C:\Users\HP PC>python -m pip install git+git://github.com/petermr/pygetpapers
+Collecting git+git://github.com/petermr/pygetpapers
+  Cloning git://github.com/petermr/pygetpapers to c:\users\hp pc\appdata\local\temp\pip-req-build-6zl7oaza
+Requirement already satisfied: requests in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (2.20.0)
+Requirement already satisfied: pandas_read_xml in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (0.0.9)
+Requirement already satisfied: pandas in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (1.2.0)
+Requirement already satisfied: lxml in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (4.6.2)
+Requirement already satisfied: chromedriver_autoinstaller in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (0.2.2)
+Requirement already satisfied: xmltodict in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (0.12.0)
+Requirement already satisfied: selenium in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.1) (3.12.0)
+Requirement already satisfied: chardet<3.1.0,>=3.0.2 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from requests->pygetpapers==0.0.1) (3.0.4)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from requests->pygetpapers==0.0.1) (2020.12.5)
+Requirement already satisfied: urllib3<1.25,>=1.21.1 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from requests->pygetpapers==0.0.1) (1.24.3)
+Requirement already satisfied: idna<2.8,>=2.5 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from requests->pygetpapers==0.0.1) (2.7)
+Requirement already satisfied: zipfile36 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pygetpapers==0.0.1) (0.1.3)
+Requirement already satisfied: pyarrow in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pygetpapers==0.0.1) (3.0.0)
+Requirement already satisfied: distlib in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pygetpapers==0.0.1) (0.3.1)
+Requirement already satisfied: numpy>=1.16.5 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas->pygetpapers==0.0.1) (1.20.1)
+Requirement already satisfied: python-dateutil>=2.7.3 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas->pygetpapers==0.0.1) (2.8.1)
+Requirement already satisfied: pytz>=2017.3 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from pandas->pygetpapers==0.0.1) (2021.1)
+Requirement already satisfied: six>=1.5 in c:\users\hp pc\appdata\local\programs\python\python39\lib\site-packages (from python-dateutil>=2.7.3->pandas->pygetpapers==0.0.1) (1.15.0)
+Using legacy 'setup.py install' for pygetpapers, since package 'wheel' is not installed.
+Installing collected packages: pygetpapers
+    Running setup.py install for pygetpapers ... done
+Successfully installed pygetpapers-0.0.1
+WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
+You should consider upgrading via the 'C:\Users\HP PC\AppData\Local\Programs\Python\Python39\python.exe -m pip install --upgrade pip' command.
+
+##Check for installation of pygetpapers by giving command 'pygetpapers --help' in commandline.
+C:\Users\HP PC>pygetpapers --help
+usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-f FROMPICKLE] [-p] [-j] [-c] [-u UPDATE]
+
+Welcome to Pygetpapers. -h or --help for help
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -q QUERY, --query QUERY
+                        query string transmitted to repository API. Eg. 'Artificial Intelligence' or 'Plant Parts'. To
+                        escape special characters within the quotes, use backslash. The query to be quoted in either
+                        single or double quotes.
+  -k LIMIT, --limit LIMIT
+                        maximum number of hits (default: 100)
+  -o OUTPUT, --output OUTPUT
+                        output directory (Default: current working directory)
+  -v, --onlyquery       Saves pickle file containing the result of the query in storage. The pickle file can be given
+                        to --frompickle to download the papers later.
+  -f FROMPICKLE, --frompickle FROMPICKLE
+                        Reads the picke and makes the xml files. Takes the path to the pickle as the input
+  -p, --downloadpdf     Downloads full text pdf files for the papers. Works only with --api method.
+  -j, --makejson        Stores the per-document metadata as json. Works only with --api method.
+  -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
+  -u UPDATE, --update UPDATE
+                        Updates the corpus by downloading new papers. Requires -k or --limit (If not provided, default
+                        will be used) and -q or --query (must be provided) to be given. Takes the path to the pickle
+                        as the input.
+
