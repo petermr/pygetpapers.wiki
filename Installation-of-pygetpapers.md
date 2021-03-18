@@ -332,3 +332,16 @@ optional arguments:
                         as the input.
 ```
 
+### Tester 4: Radhu Ladani
+### OS: Windows 10
+#### Running pygetpapers 
+- Python installation on local computer
+- Open commandline and changed the working directory using `cd`  
+- Cloned the repository using `git clone` command to the local computer: ` git clone https://github.com/petermr/pygetpapers`
+- This single commad will install pygetpapers
+```
+pip3 install git+git://github.com/ayush4921/pygetpapers.git
+
+```
+
+
