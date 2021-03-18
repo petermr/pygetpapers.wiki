@@ -394,7 +394,7 @@ optional arguments:
                         will be used) and -q or --query (must be provided) to be given. Takes the path to the pickle
                         as the input.
 ```
-- Example query: `Pygetpapers -q "Medicinal Activities" -k 50 -o output_test` 
+- Example query: `Pygetpapers -q "Medicinal Activities" -k 50 -m -o output_test` 
 
 
 - This query created "output_test" in the current directory which we define in the path.
