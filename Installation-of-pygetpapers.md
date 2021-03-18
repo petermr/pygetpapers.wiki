@@ -334,14 +334,76 @@ optional arguments:
 
 ### Tester 4: Radhu Ladani
 ### OS: Windows 10
-#### Running pygetpapers 
-- Python installation on local computer
-- Open commandline and changed the working directory using `cd`  
-- Cloned the repository using `git clone` command to the local computer: ` git clone https://github.com/petermr/pygetpapers`
-- This single commad will install pygetpapers
+#### Prerequisites 
+- Python installation on local computer.
+- Open commandline and changed the working directory using `cd`.  
+- Cloned the repository using `git clone` command to the local computer: ` git clone https://github.com/petermr/pygetpapers`.
+- This single command will install pygetpapers `pip3 install git+git://github.com/ayush4921/pygetpapers.git`.
 ```
-pip3 install git+git://github.com/ayush4921/pygetpapers.git
+C:\Users\DELL\Radhu>pip3 install git+git://github.com/ayush4921/pygetpapers.git
+Collecting git+git://github.com/ayush4921/pygetpapers.git
+  Cloning git://github.com/ayush4921/pygetpapers.git to c:\users\dell\appdata\local\temp\pip-req-build-3c6tx2zj
+  Running command git clone -q git://github.com/ayush4921/pygetpapers.git 'C:\Users\DELL\AppData\Local\Temp\pip-req-build-3c6tx2zj'
+Requirement already satisfied: requests in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (2.20.0)
+Requirement already satisfied: pandas_read_xml in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (0.0.9)
+Requirement already satisfied: pandas in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (1.2.0)
+Requirement already satisfied: lxml in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (4.6.2)
+Requirement already satisfied: chromedriver_autoinstaller in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (0.2.2)
+Requirement already satisfied: xmltodict in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (0.12.0)
+Requirement already satisfied: selenium in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pipreqs==0.0.1) (3.12.0)
+Requirement already satisfied: numpy>=1.16.5 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas->pipreqs==0.0.1) (1.20.1)
+Requirement already satisfied: pytz>=2017.3 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas->pipreqs==0.0.1) (2021.1)
+Requirement already satisfied: python-dateutil>=2.7.3 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas->pipreqs==0.0.1) (2.8.1)
+Requirement already satisfied: six>=1.5 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from python-dateutil>=2.7.3->pandas->pipreqs==0.0.1) (1.15.0)
+Requirement already satisfied: distlib in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pipreqs==0.0.1) (0.3.1)
+Requirement already satisfied: zipfile36 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pipreqs==0.0.1) (0.1.3)
+Requirement already satisfied: pyarrow in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from pandas_read_xml->pipreqs==0.0.1) (3.0.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from requests->pipreqs==0.0.1) (2020.12.5)
+Requirement already satisfied: idna<2.8,>=2.5 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from requests->pipreqs==0.0.1) (2.7)
+Requirement already satisfied: urllib3<1.25,>=1.21.1 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from requests->pipreqs==0.0.1) (1.24.3)
+Requirement already satisfied: chardet<3.1.0,>=3.0.2 in c:\users\dell\appdata\local\programs\python\python39\lib\site-packages (from requests->pipreqs==0.0.1) (3.0.4)
+```
+#### Running `pygetpapers` on the cmd
+- Run `pygetpapers --help`
+##### Output
+```
+C:\Users\DELL\Radhu>pygetpapers --help
+usage: pygetpapers [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-f FROMPICKLE] [-p] [-j] [-c] [-u UPDATE]
 
+Welcome to Pygetpapers. -h or --help for help
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -q QUERY, --query QUERY
+                        query string transmitted to repository API. Eg. 'Artificial Intelligence' or 'Plant Parts'. To
+                        escape special characters within the quotes, use backslash. The query to be quoted in either
+                        single or double quotes.
+  -k LIMIT, --limit LIMIT
+                        maximum number of hits (default: 100)
+  -o OUTPUT, --output OUTPUT
+                        output directory (Default: current working directory)
+  -v, --onlyquery       Saves pickle file containing the result of the query in storage. The pickle file can be given
+                        to --frompickle to download the papers later.
+  -f FROMPICKLE, --frompickle FROMPICKLE
+                        Reads the picke and makes the xml files. Takes the path to the pickle as the input
+  -p, --downloadpdf     Downloads full text pdf files for the papers. Works only with --api method.
+  -j, --makejson        Stores the per-document metadata as json. Works only with --api method.
+  -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
+  -u UPDATE, --update UPDATE
+                        Updates the corpus by downloading new papers. Requires -k or --limit (If not provided, default
+                        will be used) and -q or --query (must be provided) to be given. Takes the path to the pickle
+                        as the input.
 ```
+- Example query: `Pygetpapers -q "Medicinal Activities" -k 50 -o output_test` 
+
+
+- This query created "output_test" in the current directory which we define in the path.
+
+- A folder `papers` was created within "output_test" where both the `.XML` and `.pdf` of 50 papers were downloaded. The corresponding pickle files were also created for each paper.
+- `.csv` file with PMC id, HTML link, pdf link, title, and the author info was created in papers
+- no errors
+
+
+
 
 
