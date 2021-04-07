@@ -72,7 +72,7 @@ gave the output
 
 *result of test* 
 
-...
+etc. ...
 
 <hr/>
 
