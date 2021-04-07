@@ -208,7 +208,7 @@ Installing collected packages: pygetpapers
 Successfully installed pygetpapers-0.0.3.1
 ```
 
-- Check your installation by running `pygetpapers --help` on your commandline.
+####Check your installation by running `pygetpapers --help` on your commandline.
 - Result
 ```
 C:\Users\vasan>pygetpapers --help
@@ -255,11 +255,11 @@ optional arguments:
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
   --synonym             Results contain synonyms as well.
 ```
-- Test query 1
+####Test query 1
 -  query commmand : `pygetpapers -q "Plant genes" -o "testingfiles" -s -p -c -x -k 10`
 - A folder created named "testingfiles" containing 10 papers with PMC ID and each PMC ID includes JSON file, fullltext csv, pdf, xml and supplementary  files.
 
-- Test query 2
+####Test query 2
 - `pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"`
 - `-l` (--loglevel) and it provides logging level such as info, warning, debug, error, critical
 - Result
