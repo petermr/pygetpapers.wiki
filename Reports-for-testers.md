@@ -262,7 +262,7 @@ optional arguments:
 #### Test query 2
 - `pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"`
 - `-l` (--loglevel) and it provides logging level such as info, warning, debug, error, critical
-- Result
+- Output
 ```
 C:\Users\vasan>pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"
 INFO: Total Hits are 325273
