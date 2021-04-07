@@ -175,7 +175,7 @@ You should consider upgrading via the 'c:\users\hp pc\appdata\local\programs\pyt
 ### Date: 7th April 2021
 #### Installation of pygetpapers and running query
 - Update your installation using `pip install git+git://github.com/petermr/pygetpapers` on your commandline and the new version of pygetpapers will get installed.
-- Result
+- Output
 
 ```
 C:\Users\vasan>pip install git+git://github.com/petermr/pygetpapers
@@ -208,8 +208,8 @@ Installing collected packages: pygetpapers
 Successfully installed pygetpapers-0.0.3.1
 ```
 
-####Check your installation by running `pygetpapers --help` on your commandline.
-- Result
+#### Check your installation by running `pygetpapers --help` on your commandline.
+- Output
 ```
 C:\Users\vasan>pygetpapers --help
 usage: pygetpapers [-h] [-v] [-q QUERY] [-o OUTPUT] [-x] [-p] [-s] [--references REFERENCES] [-n]
@@ -255,11 +255,11 @@ optional arguments:
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
   --synonym             Results contain synonyms as well.
 ```
-####Test query 1
+#### Test query 1
 -  query commmand : `pygetpapers -q "Plant genes" -o "testingfiles" -s -p -c -x -k 10`
 - A folder created named "testingfiles" containing 10 papers with PMC ID and each PMC ID includes JSON file, fullltext csv, pdf, xml and supplementary  files.
 
-####Test query 2
+#### Test query 2
 - `pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"`
 - `-l` (--loglevel) and it provides logging level such as info, warning, debug, error, critical
 - Result
