@@ -134,7 +134,7 @@ INFO: Wrote the pdf file for PMC7782162
 ### OS: Windows 10
 ### Date: 7April2021
 #### Installation of pygetpapers
-###give command in cmd:```pip install git+git://github.com/petermr/pygetpapers```
+##### give command in cmd:```pip install git+git://github.com/petermr/pygetpapers```
 ```C:\Users\HP PC>pip install git+git://github.com/petermr/pygetpapers
 Collecting git+git://github.com/petermr/pygetpapers
   Cloning git://github.com/petermr/pygetpapers to c:\users\hp pc\appdata\local\temp\pip-req-build-id5w7re6
