@@ -58,9 +58,23 @@ gave the output
 
 ... and so on, testing each feature of `pygetpapers` one by one...
 
-<hr>
+<hr/>
+
 *Tests for each function.*
-<hr>
+
+## flags
+
+### -k
+
+*result of test.*
+
+### -l
+
+*result of test* 
+
+...
+
+<hr/>
 
 ## stress testing 
 
