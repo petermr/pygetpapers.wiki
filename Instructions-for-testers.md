@@ -1,5 +1,8 @@
-# Install pygetpapers#
-*record your actions and results*
+# Alpha test fio pygetpapers
+
+This script is for alphatesters. Please make sure you record which section/s you tested and the date. If you feel that any tests reveal serious errors (e.g. Stack traces) please raise an issue and report that you have done so.
+
+*Always record your actions and results*
 
 ## current environment
 
@@ -12,20 +15,21 @@
 ### Environment variables
 *details of any relevant to `pygetpapers`*
 
-## installation
+## installation 
 
-###download
+###download software
 
 *URL of source*
 
 ### Proof of installation
-*simple commandline with help output*
+*@Ayush simple commandline with help output.*
 
-## test query
 
-### installation tests
+### installation smoke tests
 
-*provide simple tests with known outcomes. Alwats record the date as yyyy-mm-dd as EPMC will change.*
+*@Ayush provide simple tests with known outcomes so everyone runs the same.
+
+*@Testers. Always record the date as yyyy-mm-dd as EPMC will change.*
 
 *This search should give 5 hits - maybe one or two more*
 ```
