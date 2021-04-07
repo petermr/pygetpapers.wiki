@@ -22,12 +22,12 @@ This script is for alpha-testers. Please make sure you record which section/s yo
 *URL of source*
 
 ### Proof of installation
-*@Ayush simple commandline with help output.*
+*simple commandline with help output.*
 
 
 ### installation smoke tests
 
-*@Ayush provide simple tests with known outcomes so everyone runs the same.
+*@Ayush provide simple tests with known outcomes so everyone runs the same.*
 
 *@Testers. Always record the date as yyyy-mm-dd as EPMC will change.*
 
@@ -72,7 +72,7 @@ gave the output
 
 *result of test* 
 
-etc. ...
+*and all other flags, etc. ...*
 
 <hr/>
 
@@ -82,7 +82,7 @@ etc. ...
 
 ## compatibility with `ami`
 
-*test that the output of `pygetpapers` can be directly read into `ami`. The name of the `ami` project should be the same as `--outdir`. No renaming should be necessary. It should be possible to run:
+*test that the output of `pygetpapers` can be directly read into `ami`. The name of the `ami` project should be the same as `--outdir`. No renaming should be necessary. It should be possible to run:*
 ````
 pygetpapers -q foo -o bar -x -k 10
 ami -p bar search --dict country
