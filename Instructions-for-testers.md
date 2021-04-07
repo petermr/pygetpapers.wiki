@@ -14,7 +14,7 @@
 
 ## installation
 ###download
-* 
+
 *URL of source*
 
 ### Proof of installation
@@ -24,15 +24,15 @@
 
 ### installation tests
 
-*provide simple tests with known outcomes. Alwats record the date as yyyy-mm-dd as EPMC will change. *
+*provide simple tests with known outcomes. Alwats record the date as yyyy-mm-dd as EPMC will change.*
 
-*This search should give 5 hits - maybe one or two more *
+*This search should give 5 hits - maybe one or two more*
 ```
 pygetpapers -q covid20 -n 
 ```
 gave the output
 ```
-*cut and paste output here *
+*cut and paste output here*
 ```
 
 *The rest are much too general*
@@ -44,12 +44,12 @@ gave the output
 *use the docs to create and submit a query for "tulsi" without download. Record the date, your input and output*
 
 ### multiword query
-*repeat for "Ocimum sanctum" *
+*repeat for "Ocimum sanctum"*
 
 ## download tests
 
-*download 50 papers for "tulsi" *
-*record what you did, the terminal output, and the disk output *
+*download 50 papers for "tulsi"*
+*record what you did, the terminal output, and the disk output*
 
 ... and so on, testing each feature of `pygetpapers` one by one...
 
