@@ -165,7 +165,8 @@ Installing collected packages: pygetpapers
     Running setup.py install for pygetpapers ... done
 Successfully installed pygetpapers-0.0.3.1
 WARNING: You are using pip version 20.2.3; however, version 21.0.1 is available.
-You should consider upgrading via the 'c:\users\hp pc\appdata\local\programs\python\python39\python.exe -m pip install --upgrade pip' command.```
+You should consider upgrading via the 'c:\users\hp pc\appdata\local\programs\python\python39\python.exe -m pip install --upgrade pip' command.
+```
 
 
 
@@ -176,7 +177,8 @@ You should consider upgrading via the 'c:\users\hp pc\appdata\local\programs\pyt
 - Update your installation using `pip install git+git://github.com/petermr/pygetpapers` on your commandline and the new version of pygetpapers will get installed.
 ## Result
 
-```C:\Users\vasan>pip install git+git://github.com/petermr/pygetpapers
+```
+C:\Users\vasan>pip install git+git://github.com/petermr/pygetpapers
 Collecting git+git://github.com/petermr/pygetpapers
   Cloning git://github.com/petermr/pygetpapers to c:\users\vasan\appdata\local\temp\pip-req-build-7d0v_az0
 Requirement already satisfied: requests in c:\users\vasan\appdata\local\programs\python\python39\lib\site-packages (from pygetpapers==0.0.3.1) (2.25.1)
@@ -203,7 +205,8 @@ Building wheels for collected packages: pygetpapers
   Stored in directory: C:\Users\vasan\AppData\Local\Temp\pip-ephem-wheel-cache-cbi4pcjd\wheels\91\d1\11\341c5b9440e416ab82c2d7b3ce086fb12256db35effd396391
 Successfully built pygetpapers
 Installing collected packages: pygetpapers
-Successfully installed pygetpapers-0.0.3.1```
+Successfully installed pygetpapers-0.0.3.1
+```
 
 ### Check your installation by running `pygetpapers --help` on your commandline.
 ### Result
