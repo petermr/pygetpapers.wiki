@@ -14,14 +14,18 @@
 
 ## installation
 ###download
-* URL of source *
+* 
+*URL of source*
 
 ### Proof of installation
-*simple commandline with help output *
+*simple commandline with help output*
 
 ## test query
+
 ### installation tests
+
 *provide simple tests with known outcomes. Alwats record the date as yyyy-mm-dd as EPMC will change. *
+
 *This search should give 5 hits - maybe one or two more *
 ```
 pygetpapers -q covid20 -n 
@@ -35,6 +39,7 @@ gave the output
 
 ## query tests
 <s>`Make a simple query. Use the exisiting documentation to guide your way.</s>
+
 ### single word query
 *use the docs to create and submit a query for "tulsi" without download. Record the date, your input and output*
 
