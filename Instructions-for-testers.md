@@ -58,6 +58,10 @@ gave the output
 
 ... and so on, testing each feature of `pygetpapers` one by one...
 
+<hr>
+*Tests for each function.*
+<hr>
+
 ## stress testing 
 
 *Attempt to break the system. Examples could be:*
