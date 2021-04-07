@@ -210,7 +210,8 @@ Successfully installed pygetpapers-0.0.3.1
 
 ### Check your installation by running `pygetpapers --help` on your commandline.
 ### Result
-```C:\Users\vasan>pygetpapers --help
+```
+C:\Users\vasan>pygetpapers --help
 usage: pygetpapers [-h] [-v] [-q QUERY] [-o OUTPUT] [-x] [-p] [-s] [--references REFERENCES] [-n]
                    [--citations CITATIONS] [-l LOGLEVEL] [-f LOGFILE] [-k LIMIT] [-r RESTART] [-u UPDATE]
                    [--onlyquery] [-c] [--synonym]
@@ -252,7 +253,8 @@ optional arguments:
   --onlyquery           Saves json file containing the result of the query in storage. The json file can be given to
                         --restart to download the papers later.
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
-  --synonym             Results contain synonyms as well.```
+  --synonym             Results contain synonyms as well.
+```
 ### Test query 1
 -  query commmand : `pygetpapers -q "Plant genes" -o "testingfiles" -s -p -c -x -k 10`
 - A folder created named "testingfiles" containing 10 papers with PMC ID and each PMC ID includes JSON file, fullltext csv, pdf, xml and supplementary  files.
@@ -261,7 +263,8 @@ optional arguments:
 - `pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"`
 - `-l` (--loglevel) and it provides logging level such as info, warning, debug, error, critical
 - Result
-```C:\Users\vasan>pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"
+```
+C:\Users\vasan>pygetpapers -q "Plant genes" -o "testing_files" -s -p -c -x -k 10 -l "info"
 INFO: Total Hits are 325273
 WARNING: Keywords not found for paper 1
 WARNING: Keywords not found for paper 4
@@ -298,4 +301,5 @@ INFO: */Wrote xml for PMC5343966/
 INFO: Wrote the pdf file for PMC5343966
 INFO: Made Supplementary files for PMC5596367
 INFO: */Wrote xml for PMC5596367/
-INFO: Wrote the pdf file for PMC5596367```
+INFO: Wrote the pdf file for PMC5596367
+```
