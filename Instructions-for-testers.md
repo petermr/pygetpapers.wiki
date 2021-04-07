@@ -76,6 +76,19 @@ etc. ...
 
 <hr/>
 
+## comparison with `getpapers`
+
+*Please run the same query on `getpapers` and `pygetpapers` and see if the results are identical. Probably a good idea to use a query that returns a very small number of hits.*
+
+## compatibility with `ami`
+
+*test that the output of `pygetpapers` can be directly read into `ami`. The name of the `ami` project should be the same as `--outdir`. No renaming should be necessary. It should be possible to run:
+````
+pygetpapers -q foo -o bar -x -k 10
+ami -p bar search --dict country
+````
+ 
+
 ## stress testing 
 
 *Attempt to break the system. Examples could be:*
