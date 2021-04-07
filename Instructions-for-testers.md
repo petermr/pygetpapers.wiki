@@ -54,3 +54,18 @@ gave the output
 
 ... and so on, testing each feature of `pygetpapers` one by one...
 
+## stress testing 
+
+*Attempt to break the system. Examples could be:*
+
+* queries which return nothing
+* queries which would dump the whole database
+* queries with complex syntax and quoting
+* non-existing output directory or pre-existing file
+* characters outside ANSI 32-127 (e.g. Hindi)
+* queries with characters needing to be escaped
+
+
+
+
+
