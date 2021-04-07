@@ -1,6 +1,7 @@
 Format: Name of the tester, Test Performed, Result (If error, then start a github issue)
 ### Tester 1: Radhu Ladani
 ### OS: Windows 10
+### Date: 7th April 2021
 #### Running pygetpapers in commandline 
 - Check the [Installation of pygetpapers ](https://github.com/petermr/pygetpapers/wiki/Installation-of-pygetpapers#tester-4-radhu-ladani) and it's prerequisites for the set-up.
 - This command will install the updated version of pygetpapers `pip install git+git://github.com/petermr/pygetpapers`.
