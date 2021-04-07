@@ -1,6 +1,6 @@
-# Alpha test fio pygetpapers
+# Alpha test of `pygetpapers`
 
-This script is for alphatesters. Please make sure you record which section/s you tested and the date. If you feel that any tests reveal serious errors (e.g. Stack traces) please raise an issue and report that you have done so.
+This script is for alpha-testers. Please make sure you record which section/s you tested and the date. If you feel that any tests reveal serious errors (e.g. Stack traces) please raise an issue and report that you have done so.
 
 *Always record your actions and results*
 
