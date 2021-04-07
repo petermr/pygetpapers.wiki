@@ -130,9 +130,10 @@ INFO: */Wrote xml for PMC7782162/
 INFO: Wrote the pdf file for PMC7782162
 ```
 
-#Tester 2 Kanishka Parashar
-##OS: Windows 10
-##Installation of pygetpapers
+### Tester2:  Kanishka Parashar
+### OS: Windows 10
+### Date: 7April2021
+#### Installation of pygetpapers
 ###give command in cmd:```pip install git+git://github.com/petermr/pygetpapers```
 ```C:\Users\HP PC>pip install git+git://github.com/petermr/pygetpapers
 Collecting git+git://github.com/petermr/pygetpapers
