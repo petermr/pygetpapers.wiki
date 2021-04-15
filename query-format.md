@@ -2,27 +2,27 @@
 Queries are processed by EuropePMC. In their simplest form, they can be free text, like this:
 
 ```
---query 'brain tumour rnaseq'
+--query "brain tumour rnaseq"
 ```
 
 But they can also be much more detailed, using the EuropePMC webservice's query language (see Appendix 1 of [the EuropePMC reference PDF](http://europepmc.org/docs/EBI_Europe_PMC_Web_Service_Reference.pdf)).
 
-For example we can restrict our search to only papers that mention 'transcriptome assembly' in the methods:
+For example, we can restrict our search to only papers that mention "transcriptome assembly" in the methods:
 
 ```
---query 'METHODS:"transcriptome assembly"'
+--query "METHODS:'transcriptome assembly'"
 ```
 
 Or to only papers with a CC-BY license:
 
 ```
---query 'LICENSE:"cc by" OR LICENSE:"cc-by"'
+--query "LICENSE:'cc by' OR LICENSE:'cc-by'"
 ```
 
 Note that in this case, we combine two restrictions using the logical `OR` keyword. We can also use `AND`, and can group operations using brackets:
 
 ```
---query '(LICENSE:"cc by" OR LICENSE:"cc-by") AND METHODS:"transcriptome assembly"'
+--query "(LICENSE:'cc by' OR LICENSE:'cc-by') AND METHODS:'transcriptome assembly'"
 ```
 
 A selection of the most commonly useful search fields are explained below...
