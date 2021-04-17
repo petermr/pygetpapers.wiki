@@ -68,3 +68,73 @@ ebola1g/
 
 14 directories, 18 files
 ```
+# pygetpapers
+
+*(The command `-a` is not recognised but should be re-instated for compatibility).*
+
+```
+pygetpapers -q ebola1 -x -o ebola1p
+INFO: Total Hits are 10
+INFO: Total Hits are 10
+WARNING: Could not find more papers
+WARNING: html url not found for paper 1
+WARNING: Abstract not found for paper 1
+WARNING: Keywords not found for paper 1
+WARNING: pdf url not found for paper 1
+WARNING: Author list not found for paper 1
+WARNING: Abstract not found for paper 2
+WARNING: Keywords not found for paper 2
+WARNING: Keywords not found for paper 3
+WARNING: Abstract not found for paper 4
+WARNING: Keywords not found for paper 4
+WARNING: Author list not found for paper 4
+WARNING: Keywords not found for paper 5
+WARNING: Keywords not found for paper 6
+WARNING: Author list not found for paper 6
+WARNING: Keywords not found for paper 7
+INFO: Saving XML files to /Users/pm286/projects/aroma_game/ebola1p/*/fulltext.xml
+INFO: */Wrote xml for PMC7822617/
+INFO: */Wrote xml for PMC7436544/
+INFO: */Wrote xml for PMC4587849/
+INFO: */Wrote xml for PMC7130407/
+INFO: */Wrote xml for PMC5630589/
+INFO: */Wrote xml for PMC4339239/
+INFO: */Wrote xml for PMC4493273/
+```
+giving
+```
+$ tree ebola1p
+ebola1p
+├── PMC4339239
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC4493273
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC4587849
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC5630589
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC7130407
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC7436544
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+├── PMC7822617
+│   ├── eupmc_result.json
+│   └── fulltext.xml
+└── eupmc_results.json
+
+# differences
+* `getpapers` downloads the `-a` metadata. This should be included in `pygetpapers`
+* `getpapers` includes all articles, not just `PMC...`. This should be included in `pygetpapers`
+* The INFO and WARNINGS are different
+* `pygetpapers` should not use "paper 1", etc. Use the IDs
+* `getpapers` writes eupmc_fulltext_html_urls.txt. This is useful.
+* `getpapers` mangles filenames "abc/def/*.json" into a false directory structure. We probably can't change this. In any case `pygetpapers` should avoid this and use (say)  "abc_def/*.json"
+* `getpapers` has not downloaded `PMC7822617/fulltext.xml`. `pygetpapers` has created a ZERO BYTES file. This will confuse people and should be omitted . 
+
+
