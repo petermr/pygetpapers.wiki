@@ -47,3 +47,21 @@ INFO: */Wrote xml for PMC7676390/\r
 - Selection of checkbox into the `tk window` generate query: `['pygetpapers', '-q', '("Brazil" OR "India" OR "South Africa") AND ("Alliaria petiolata" OR "Lantana camara" OR "Mikania micrantha")', '-o', 'C:\\Users\\DELL\\temp', '-k', '10', '-x', '-c'] ` 
 - This query created "temp" in the current directory and in this folder .XML of 10 papers were downloaded with CSV metadata file 
 
+
+### Tester2: Kanishka Parashar
+### OS: Windows 10
+### Date: 30April 2021
+- Git pull all repositories : CEVOpen, OpenDiagram, Dictionary by commandline commands
+
+#### Open `gui.py` file (`C:\Users\HP PC\openDiagram\physchem\python\gui.py`) in VS code
+- Make changes to the `gui.py` files such that the HOME directs to your home directory.
+like-
+```
+DICTIONARY_HOME= "/Users/HP PC/dictionary"
+CEV_DICTIONARY_HOME= "/Users/HP PC/CEVOpen/dictionary"
+
+```
+- Save changes in the `gui.py` file.
+#### Run `gui.py` in cmd, copy path `C:\Users\HP PC\openDiagram\physchem\python` and give command `C:\Users\HP PC\openDiagram\physchem\python>python gui.py`
+- A `tk window` will appear on screen
+
