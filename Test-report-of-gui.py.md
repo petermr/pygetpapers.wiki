@@ -64,4 +64,13 @@ CEV_DICTIONARY_HOME= "/Users/HP PC/CEVOpen/dictionary"
 - Save changes in the `gui.py` file.
 #### Run `gui.py` in cmd, copy path `C:\Users\HP PC\openDiagram\physchem\python` and give command `C:\Users\HP PC\openDiagram\physchem\python>python gui.py`
 - A `tk window` will appear on screen
+- ![Screenshot (85)](https://user-images.githubusercontent.com/77184334/116654348-91c1e200-a9a6-11eb-9712-14567eb0d16b.png)
+- It will include : 
+- `output dir` for output/result where papers will be downloded
+- `create dictboxes` for query selection as `country`, `ethics`, `invasive`, `plant_part`, `parkinsons`
+- `output` as : XML, PDF, CSV, SUPP, `make sections` 
+- `maximum hits (-k)` this for the limit or number of papers the person wants to download
+- A `query box` to write a query
+
+
 
