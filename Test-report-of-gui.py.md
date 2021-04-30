@@ -72,5 +72,47 @@ CEV_DICTIONARY_HOME= "/Users/HP PC/CEVOpen/dictionary"
 - `maximum hits (-k)` this for the limit or number of papers the person wants to download
 - A `query box` to write a query
 
+#### Query Example:
+- After giving command in cmd to run `gui.py` a `tk window` will appear on the screen.
+- set the output directory in my case it is `C:\Users\HP PC\temp\temp1`
+- Select a query from the box, in my case `invasie` another box will appear on the same `tk window` showing list of plants, select as per your choice, set the limit (k) in my case it is set to 10
+- mark the `section` box as per your choice. 
+- write query in the query box , `essential oils` in my case.
+- After this click on `run pygetpapers query` box
+- you will get results for end search
+- ![Screenshot (86)](https://user-images.githubusercontent.com/77184334/116655926-75737480-a9a9-11eb-8d53-d5760c2f5fe5.png)
+- Your papers will be downloaded at the given output directory
+- ![Screenshot (87)](https://user-images.githubusercontent.com/77184334/116656032-a0f65f00-a9a9-11eb-96d1-68bb9ba905aa.png)
+
+#### Your cmd will appear like:
+```
+C:\Users\HP PC\openDiagram\physchem\python>python gui.py
+ROOT .
+/Users/HP PC/CEVOpen/dictionary\Invasive_species\invasive_plant.xml
+entries 460
+HITS  33\r
+txt .!frame8.!frame
+making sections ['ami', '-p', 'C:\\Users\\HP PC\\temp\\temp1', 'section']
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "C:\Users\HP PC\AppData\Local\Programs\Python\Python39\lib\tkinter\__init__.py", line 1884, in __call__
+    return self.func(*args)
+  File "C:\Users\HP PC\openDiagram\physchem\python\gui.py", line 426, in create_query_and_run
+    self.create_sections()
+  File "C:\Users\HP PC\openDiagram\physchem\python\gui.py", line 434, in create_sections
+    stdout_lines, _ = self.run_subprocess_get_lines(args)
+  File "C:\Users\HP PC\openDiagram\physchem\python\gui.py", line 389, in run_subprocess_get_lines
+    completed_process = subprocess.run(args, capture_output=True)
+  File "C:\Users\HP PC\AppData\Local\Programs\Python\Python39\lib\subprocess.py", line 501, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\HP PC\AppData\Local\Programs\Python\Python39\lib\subprocess.py", line 947, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\HP PC\AppData\Local\Programs\Python\Python39\lib\subprocess.py", line 1416, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+```
+
+
 
 
