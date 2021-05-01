@@ -87,7 +87,7 @@ Queries are build using `-q` flag. The query format can be found at http://europ
    
    ![r](https://user-images.githubusercontent.com/70321942/116773769-3b6fa480-aa75-11eb-99cb-80db89b00b15.PNG)
 
-9. it user wants synonym then `--synonym` provides results which contain synonyms as well
+9. if user wants synonym then `--synonym` provides results which contain synonyms as well
 
    `pygetpapers --onlyquery -q "lantana" -k 10 -o "test" -c --synonym`
  
