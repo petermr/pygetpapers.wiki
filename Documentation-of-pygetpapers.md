@@ -22,12 +22,21 @@ Manually clone the repository and run `python setup.py install` from inside the 
     Ensure pygetpapers has been installed by reopening terminal and typing the command `pygetpapers`
 
     You should see a help message come up.
+
+If user want to update the version of `pygetpapers` then git pull the repository and enter the command: `pip install git+git://github.com/petermr/pygetpapers`
+
+![update](https://user-images.githubusercontent.com/70321942/116772749-92be4680-aa6e-11eb-94d0-5dbc1df67c61.PNG)
+
+
 ### Usage
 - Type the command `pygetpapers` to run the help.
 
 ![help](https://user-images.githubusercontent.com/70321942/116694877-70c8b380-a9dd-11eb-9dfa-48cf8632bee5.PNG)
 
+[Find the Query Format here](https://github.com/petermr/pygetpapers/wiki/query-format)
+
 Queries are build using `-q` flag. The query format can be found at http://europepmc.org/docs/EBI_Europe_PMC_Web_Service_Reference.pdf A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/query-format
+
 
 ### Sample queries:
 
@@ -49,13 +58,30 @@ Queries are build using `-q` flag. The query format can be found at http://europ
 
    ![3](https://user-images.githubusercontent.com/70321942/116697221-8c818900-a9e0-11eb-8a29-5414314b415d.PNG)
 
-4. If the user wants to update an existing corpus in the directory test which has eupmc_resuts.json with 100 papers of query `lantana` along with their xmls and pdfs, the following query can be used:
+4. The following query just create the html output for metadata of 100 papers on the topic `lantana` in an output directory called "test"
+
+   `pygetpapers --onlyquery -q "lantana" -k 100 --makehtml -o "test"`
+
+   ![Screenshot (717)](https://user-images.githubusercontent.com/70321942/116772890-90a8b780-aa6f-11eb-9826-65ba62275ce1.png)
+
+5. The following nested query downloads 100 full text xmls, pdfs files along with the csv and json(default) for the topic "(lantana camara) AND (eichhornia crassipes)" using logical AND keyword and saves them in a directory called "test"
+   
+   `pygetpapers -q "(lantana camara) AND (eichhornia crassipes)" -k 100 -o "test" -c -p -x`
+
+   ![AND](https://user-images.githubusercontent.com/70321942/116773228-db2b3380-aa71-11eb-9777-1370e3616330.PNG)
+
+6. If the user wants to update an existing corpus in the directory test which has eupmc_resuts.json with 100 papers of query `lantana` along with their xmls and pdfs, the following query can be used:
 
    `pygetpapers --update "C:\Users\DELL\test\eupmc_results.json" -q "lantana" -k 10 -x -p`
 
-5. If user wants to download pdfs for a corpus in the directory test2 which has eupmc_resuts.json which originally only had xmls, or the query broke in between and they want to restart the download of pdfs and xmls, they can use the following query
+7. If user wants to download pdfs for a corpus in the directory test which has eupmc_resuts.json which originally only had xmls, or the query broke in between and they want to restart the download of pdfs and xmls, they can use the following query
 
    `pygetpapers --restart "C:\Users\DELL\test\eupmc_results.json" -o "test" -x -p -q "lantana"`
    
    ![5](https://user-images.githubusercontent.com/70321942/116698739-58a76300-a9e2-11eb-8b56-1fd177bf9b1c.PNG)
+
+
+
+
+
 
