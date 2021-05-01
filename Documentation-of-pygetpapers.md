@@ -84,11 +84,13 @@ A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/qu
    
    ![5](https://user-images.githubusercontent.com/70321942/116698739-58a76300-a9e2-11eb-8b56-1fd177bf9b1c.PNG)
 
-8. If user wants references then following query download references if available. Requires source for references (AGR,CBA,CTX,ETH,HIR,MED,PAT,PMC,PPR)
+8. If user wants references then following query download references.xml file if available. Requires source for references (AGR,CBA,CTX,ETH,HIR,MED,PAT,PMC,PPR)
 
-   `pygetpapers --onlyquery -q "lantana" -k 10 -o "test" --references MED`
+   `pygetpapers -q "lantana" -k 10 -o "test" -c -x --references PMC`
    
-   ![r](https://user-images.githubusercontent.com/70321942/116773769-3b6fa480-aa75-11eb-99cb-80db89b00b15.PNG)
+   ![rrr](https://user-images.githubusercontent.com/70321942/116775022-0f0c5600-aa7e-11eb-9625-eaddd53f9aca.PNG)   
+
+   ![rr](https://user-images.githubusercontent.com/70321942/116774866-1848f300-aa7d-11eb-907c-259e2047de69.PNG)
 
 9. if user wants synonym then `--synonym` provides results which contain synonyms as well
 
