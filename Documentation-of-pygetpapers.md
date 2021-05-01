@@ -23,7 +23,8 @@ Manually clone the repository and run `python setup.py install` from inside the 
 
     You should see a help message come up.
 
-If user want to update the version of `pygetpapers` then git pull the repository and enter the command: `pip install git+git://github.com/petermr/pygetpapers`
+If user want to update the version of `pygetpapers` then git pull the repository and enter the command: 
+`pip install git+git://github.com/petermr/pygetpapers`
 
 ![update](https://user-images.githubusercontent.com/70321942/116772749-92be4680-aa6e-11eb-94d0-5dbc1df67c61.PNG)
 
@@ -79,6 +80,20 @@ Queries are build using `-q` flag. The query format can be found at http://europ
    `pygetpapers --restart "C:\Users\DELL\test\eupmc_results.json" -o "test" -x -p -q "lantana"`
    
    ![5](https://user-images.githubusercontent.com/70321942/116698739-58a76300-a9e2-11eb-8b56-1fd177bf9b1c.PNG)
+
+8. If user wants references then following query download references if available. Requires source for references (AGR,CBA,CTX,ETH,HIR,MED,PAT,PMC,PPR)
+
+   `pygetpapers --onlyquery -q "lantana" -k 10 -o "test" --references MED`
+   
+   ![r](https://user-images.githubusercontent.com/70321942/116773769-3b6fa480-aa75-11eb-99cb-80db89b00b15.PNG)
+
+9. it user wants synonym then `--synonym` provides results which contain synonyms as well
+
+   `pygetpapers --onlyquery -q "lantana" -k 10 -o "test" -c --synonym`
+ 
+   ![s](https://user-images.githubusercontent.com/70321942/116773871-116ab200-aa76-11eb-962a-8cdd6366cc17.PNG)
+
+
 
 
 
