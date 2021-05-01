@@ -35,9 +35,11 @@ If user want to update the version of `pygetpapers` then git pull the repository
 
 ![help](https://user-images.githubusercontent.com/70321942/116694877-70c8b380-a9dd-11eb-9dfa-48cf8632bee5.PNG)
 
-[Find the Query Format here](https://github.com/petermr/pygetpapers/wiki/query-format)
+Queries are build using `-q` flag. [Find the Query Format here](https://github.com/petermr/pygetpapers/wiki/query-format)
 
-Queries are build using `-q` flag. The query format can be found at http://europepmc.org/docs/EBI_Europe_PMC_Web_Service_Reference.pdf A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/query-format
+The query format can be found at http://europepmc.org/docs/EBI_Europe_PMC_Web_Service_Reference.pdf 
+
+A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/query-format
 
 
 ### Sample queries:
