@@ -24,6 +24,7 @@ Manually clone the repository and run `python setup.py install` from inside the 
     You should see a help message come up.
 
 If user want to update the version of `pygetpapers` then git pull the repository and enter the command: 
+
 `pip install git+git://github.com/petermr/pygetpapers`
 
 ![update](https://user-images.githubusercontent.com/70321942/116772749-92be4680-aa6e-11eb-94d0-5dbc1df67c61.PNG)
