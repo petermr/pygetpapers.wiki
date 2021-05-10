@@ -112,6 +112,12 @@ A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/qu
 
      ![date](https://user-images.githubusercontent.com/70321942/117608565-f7b72200-b17b-11eb-9dfd-923653a09c50.PNG)
 
+12. If the user wants to start query from a configuration file then `--config` config file path to read query for pygetpapers
+
+    `pygetpapers --config "C:\Users\DELL\test\saved_config.ini"`
+
+     ![confi](https://user-images.githubusercontent.com/70321942/117609692-14545980-b17e-11eb-99e3-3a2ae54c3467.PNG)
+
 
 
 
