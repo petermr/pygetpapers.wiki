@@ -92,11 +92,26 @@ A condensed guide can be found at https://github.com/petermr/pygetpapers/wiki/qu
 
    ![rr](https://user-images.githubusercontent.com/70321942/116774866-1848f300-aa7d-11eb-907c-259e2047de69.PNG)
 
-9. if user wants synonym then `--synonym` provides results which contain synonyms as well
+9. If user wants synonym then `--synonym` provides results which contain synonyms as well
 
    `pygetpapers --onlyquery -q "lantana" -k 10 -o "test" -c --synonym`
  
    ![s](https://user-images.githubusercontent.com/70321942/116773871-116ab200-aa76-11eb-962a-8cdd6366cc17.PNG)
+
+10. If user wants to save the query then `--save_query` saved the passed query in a config file
+
+    `pygetpapers -q "lantana" -k 5 -o "test" -c -p -x --save_query`
+
+     ![save](https://user-images.githubusercontent.com/70321942/117607578-e5d47f80-b179-11eb-8467-e93b0cf17b62.PNG)
+    
+     ![save1](https://user-images.githubusercontent.com/70321942/117607729-3c41be00-b17a-11eb-8d7e-ad8e5e3dee42.PNG)
+
+11. If user wants to papers between particular date then `--startdate` gives papers starting from given date. Format: YYYY-MM-DD and `--enddate` gives papers till given date. Format: YYYY-MM-DD
+
+    `pygetpapers -q "lantana" -k 10 -o "test" -c -x --startdate 2020-05-01 --enddate 2021-05-01`
+
+     ![date](https://user-images.githubusercontent.com/70321942/117608565-f7b72200-b17b-11eb-9dfd-923653a09c50.PNG)
+
 
 
 
