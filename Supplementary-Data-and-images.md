@@ -191,3 +191,32 @@ SciRep_project/
 │       └── 41598_2020_Article_66260.nxml
 └── eupmc_results.json
 ```
+
+# Example PMC7400000 from MDPI
+No zip file, and crashes (pygetpapers needs mending)
+
+# Example PMC7500000 from BMC
+```
+pygetpapers -q PMC7500000 -z -o BMC_project
+INFO: Total Hits are 1
+WARNING: Could not find more papers
+INFO: Wrote zip files for PMC7500000
+(base) pm286macbook:PMC_download_test pm286$ tree BMC_project/
+BMC_project/
+├── PMC7500000
+│   ├── eupmc_result.json
+│   └── ftpfiles
+│       ├── 12920_2020_789_Fig1_HTML.jpg
+│       ├── 12920_2020_789_Fig2_HTML.jpg
+│       ├── 12920_2020_789_MOESM1_ESM.pdf
+│       ├── 12920_2020_789_MOESM2_ESM.xls
+│       └── 12920_2020_Article_789.nxml
+└── eupmc_results.json
+
+```
+The JPGs are from the figures in the paper.
+
+the ESM are electronic supplemental material (i.e. suppdata).
+
+
+
