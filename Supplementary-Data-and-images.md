@@ -4,6 +4,9 @@
 Varies considerably by publisher, repository. Don't expect a consistent description. Also called:
 * supplement(al/ary) data
 * supporting information
+* additional material
+
+etc.
 
 ## example
 We take PMC7200000 as an example (from publisher PLoS). Other publishers would each treat this slightly differently
@@ -92,7 +95,7 @@ Click here for additional data file.(191K, pdf)
 │   │   │   ├── pone.0231744.g008.gif
 │   │   │   ├── pone.0231744.g008.jpg
 
-// a human-readable manifest (see below)
+// the full text of the paper (identical to fulltext.xml)
 │   │   │   ├── pone.0231744.nxml
 
 // supplementary files (presumably the same as the targets of the hyperlinks in the paper)
@@ -103,10 +106,13 @@ Click here for additional data file.(191K, pdf)
 │   │   │   ├── pone.0231744.s005.pdf
 
 // reviewer's and author's comments (see below)
+// there is no metadata describing what this file is and I don't know if it's universal
+
 │   │   │   ├── pone.0231744.s006.docx
 
 // tables as thumbnails (GIF) and medium-res (JPG). NOTE that the actual tables are published as 
 // characters in fulltext.xml and AMI can extract them. So these are probably not worth keeping
+
 │   │   │   ├── pone.0231744.t001.gif
 │   │   │   ├── pone.0231744.t001.jpg
 │   │   │   ├── pone.0231744.t002.gif
@@ -121,7 +127,7 @@ Click here for additional data file.(191K, pdf)
 │   │   ├── fulltext.pdf
 │   │   ├── fulltext.xml
 
-// identical to the additional files above so only one copy needs keeping
+// identical in content and name to the additional files above so only one copy needs keeping
 │   │   └── supplementaryfiles
 │   │       ├── pone.0231744.s001.pdf
 │   │       ├── pone.0231744.s002.pdf
