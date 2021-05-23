@@ -219,4 +219,40 @@ The JPGs are from the figures in the paper.
 the ESM are electronic supplemental material (i.e. suppdata).
 
 
+# Example PMC7600000 from MDPI
+```
+pygetpapers -q PMC7600000 -z -o MDPI_project
+INFO: Total Hits are 1
+WARNING: Could not find more papers
+INFO: Wrote zip files for PMC7600000
+(base) pm286macbook:PMC_download_test pm286$ tree MDPI_project/
+MDPI_project/
+├── PMC7400000
+├── PMC7600000
+│   ├── eupmc_result.json
+│   └── ftpfiles
+│       ├── children-07-00174-g001.jpg
+│       └── children-07-00174.nxml
+└── eupmc_results.json
+
+```
+
+# Example PMC7700000 from Dove
+```
+pygetpapers -q PMC7700000 -z -o Dove_project
+INFO: Total Hits are 1
+WARNING: Could not find more papers
+INFO: Wrote zip files for PMC7700000
+(base) pm286macbook:PMC_download_test pm286$ tree Dove_project/
+Dove_project/
+├── PMC7700000
+│   ├── eupmc_result.json
+│   └── ftpfiles
+│       ├── OPTH-14-4047-g0001.jpg
+│       └── opth-14-4047.nxml
+└── eupmc_results.json
+```
+
+
+
 
