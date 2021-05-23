@@ -139,3 +139,55 @@ Click here for additional data file.(191K, pdf)
 └── eupmc_results.json
 ```
 
+# Example PMC7300000 from ScientificReports
+
+```
+pygetpapers -q PMC7300000 -z -o SciRep_project
+INFO: Total Hits are 1
+WARNING: Could not find more papers
+WARNING: Keywords not found for paper 1
+INFO: Wrote zip files for PMC7300000
+(base) pm286macbook:PMC_download_test pm286$ tree SciRep_project/
+SciRep_project/
+├── PMC7300000
+│   ├── eupmc_result.json
+│   └── ftpfiles
+
+// small math equations/expressions
+│       ├── 41598_2020_66260_Article_Equa.gif
+│       ├── 41598_2020_66260_Article_Equb.gif
+│       ├── 41598_2020_66260_Article_Equc.gif
+│       ├── 41598_2020_66260_Article_Equd.gif
+│       ├── 41598_2020_66260_Article_Eque.gif
+// larger math equations/expressions
+│       ├── 41598_2020_66260_Article_IEq1.gif
+│       ├── 41598_2020_66260_Article_IEq2.gif
+│       ├── 41598_2020_66260_Article_IEq3.gif
+│       ├── 41598_2020_66260_Article_IEq4.gif
+│       ├── 41598_2020_66260_Article_IEq5.gif
+│       ├── 41598_2020_66260_Article_IEq6.gif
+│       ├── 41598_2020_66260_Article_IEq7.gif
+│       ├── 41598_2020_66260_Article_IEq8.gif
+// Figures GIF = thumbnail , JPG = medium-res
+│       ├── 41598_2020_66260_Fig1_HTML.gif
+│       ├── 41598_2020_66260_Fig1_HTML.jpg
+│       ├── 41598_2020_66260_Fig2_HTML.gif
+│       ├── 41598_2020_66260_Fig2_HTML.jpg
+│       ├── 41598_2020_66260_Fig3_HTML.gif
+│       ├── 41598_2020_66260_Fig3_HTML.jpg
+│       ├── 41598_2020_66260_Fig4_HTML.gif
+│       ├── 41598_2020_66260_Fig4_HTML.jpg
+│       ├── 41598_2020_66260_Fig5_HTML.gif
+│       ├── 41598_2020_66260_Fig5_HTML.jpg
+│       ├── 41598_2020_66260_Fig6_HTML.gif
+│       ├── 41598_2020_66260_Fig6_HTML.jpg
+│       ├── 41598_2020_66260_Fig7_HTML.gif
+│       ├── 41598_2020_66260_Fig7_HTML.jpg
+// remote supporting information
+│       ├── 41598_2020_66260_MOESM1_ESM.pdf
+│       ├── 41598_2020_66260_MOESM2_ESM.xlsx
+│       ├── 41598_2020_66260_MOESM3_ESM.xlsx
+// fulltext.xml
+│       └── 41598_2020_Article_66260.nxml
+└── eupmc_results.json
+```
