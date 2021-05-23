@@ -253,6 +253,32 @@ Dove_project/
 └── eupmc_results.json
 ```
 
+# Example PMC7800000 from Mitochondrial DNA
+```
+pygetpapers -q PMC7800000 -z -o Mitchondrial_project
+INFO: Total Hits are 1
+WARNING: Could not find more papers
+Traceback (most recent call last):
+  File "/opt/anaconda3/bin/pygetpapers", line 8, in <module>
+    sys.exit(main())
+  File "/opt/anaconda3/lib/python3.8/site-packages/pygetpapers/pygetpapers.py", line 603, in main
+    callpygetpapers.handlecli()
+  File "/opt/anaconda3/lib/python3.8/site-packages/pygetpapers/pygetpapers.py", line 586, in handlecli
+    self.apipaperdownload(args.query, args.limit,
+  File "/opt/anaconda3/lib/python3.8/site-packages/pygetpapers/pygetpapers.py", line 377, in apipaperdownload
+    self.makexmlfiles(read_json, getpdf=getpdf, makecsv=makecsv, makexml=makexml, makehtml=makehtml,
+  File "/opt/anaconda3/lib/python3.8/site-packages/pygetpapers/pygetpapers.py", line 260, in makexmlfiles
+    self.download_tools.getsupplementaryfiles(
+  File "/opt/anaconda3/lib/python3.8/site-packages/pygetpapers/download_tools.py", line 337, in getsupplementaryfiles
+    z = zipfile.ZipFile(io.BytesIO(r.content))
+  File "/opt/anaconda3/lib/python3.8/zipfile.py", line 1268, in __init__
+    self._RealGetContents()
+  File "/opt/anaconda3/lib/python3.8/zipfile.py", line 1335, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+```
+
+
 
 
 
