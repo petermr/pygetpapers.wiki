@@ -299,8 +299,6 @@ By using `--update` command you can be sure that there are no duplicate papers. 
    pygetpapers --restart "C:\Users\shweata\essential_oil_30_1\eupmc_results.JSON" -q "lantana" -x -p
    ```
 
-   ![5](https://user-images.githubusercontent.com/70321942/116698739-58a76300-a9e2-11eb-8b56-1fd177bf9b1c.PNG)
-
 #### 9.1.4.1. Difference between `--restart` and `--update`
 - if you aren't 
 
