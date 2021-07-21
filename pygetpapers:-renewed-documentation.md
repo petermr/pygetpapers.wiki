@@ -225,6 +225,8 @@ pygetpapers -q "(METHOD: 'essential oil')" -k 30 -o "essential_oil_30_1" -c -x
 |`-o`|specifies output directory|outputs to essential_oil_30|
 |`-x`|downloads fulltext xml||
 |`-c`|downloads per-paper metadata into a single csv|downloads single file in the CSV named [`europe_pmc.csv`](resources/europe_pmc.csv)|
+
+
 `pygetpapers`, by default, writes metadata to a JSON file within:
 - individual paper directory for corresponding paper (`epmc_result.json`)
 - working directory for all downloaded papers ([`epmc_results.json`](resources/eupmc_results.json))
@@ -259,8 +261,8 @@ INFO: Total number of hits for the query are 190710
 ```
 
 ### 9.1.3. Update an existing CProject with **new papers** by feeding the metadata JSON
-The `--update` command is used to update a CProject with a new set of papers on same or different query. 
-If let's say you have a corpus of a 30 papers on 'essential oil' (like before) and would like to download 20 more papers to the same CProject directory, you use `--update` command. 
+The `--update` command is used to update a CProject with a new set of papers on the same or different query. 
+If let's say you have a corpus of 30 papers on 'essential oil' (like before) and would like to download 20 more papers to the same CProject directory, you use `--update` command. 
 
 `--update` flags takes the `eupmc_results.JSON`'s absolute path present in the CProject directory. 
 INPUT:
@@ -332,7 +334,7 @@ WARNING: Author list not found for paper 8
 WARNING: Keywords not found for paper 9
 1it [00:00, 407.69it/s]
 ```
-### 9.1.7. Download papers within certain start and end date range
+### 9.1.7. Download papers within the certain start and end date range
 By using `--startdate` and `--enddate` you can specify the date range within which the papers you want to download were first published. 
 
 ```
@@ -352,10 +354,10 @@ Using can use the `config.ini` file you created using `--save_query`, you re-run
 
 ### 9.1.10. Querying using a term list
 If your query is complex with multiple ORs, you can use `--terms` feature. To use this, you will:
-- Create a `.txt` file with list of terms separated by commas. 
+- Create a `.txt` file with a list of terms separated by commas. 
 - Give the `--terms` flag the absolute path of the `.txt` file
 
-`-q` is optional.The terms would be OR'ed with each other ANDed with the query, if given. 
+`-q` is optional. The terms would be OR'ed with each other ANDed with the query, if given. 
 
 INPUT:
 ```
@@ -386,7 +388,7 @@ OUTPUT:
 ### 9.1.12. Log file
  
 ## 9.2. Crossref
-You can query crossref api only for the metadata. 
+You can query crossref API only for the metadata. 
 ### 9.2.1. Sample query
 - The metadata formats flags are applicable as described in the EPMC tutorial
 - `--terms` and `-q` are also applicable to crossref
@@ -489,7 +491,7 @@ To request features, please put them in issues
 
 # 12. Legal Implications
 
-If you use`pygetpapers`, you should be careful to understand the law as it applies to their content mining, as they assume full responsibility for their actions when using the software.
+If you use `pygetpapers`, you should be careful to understand the law as it applies to their content mining, as they assume full responsibility for their actions when using the software.
 
 ## 12.1. Countries with copyright exceptions for content mining:
 
