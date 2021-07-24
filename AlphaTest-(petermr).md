@@ -7,6 +7,7 @@ Note: pygetpapers is well presented. This report is written with the future poss
 * background: heavy user of `getpapers` and starting to integrate `pygetpapers` into the `pyami system
 * familiarity with `pygetpapers`: very substantial
 * OS: MacOS 11.4
+* Python 3.8 (as 3.9 is incompatible with `PyCharm`)
 
 ## strategy
 * to comment on the documentation
