@@ -206,5 +206,56 @@ optional arguments:
   --filter FILTER       filter by key value pair (only crossref supported)
 ````
 
+### tests
+* created test directory in `pygetpapers/usertests/petermr` (https://github.com/petermr/pygetpapers/usertests/petermr)
+* example queries based on terpene synthases (TPSdd) which give 10-50 hits
+* comparison with manual query on EPMC site, and `getpapers 0.4.17` and `pygetpapers`
+
+**It's critical that `getpapers` and `pygetpapers` behave identically - currently they don't. This will confuse people badly.**
+
+#### manual query on EPMC site
+* TPS20 (or "TPS20" or 'TPS20') gave 28 hits
+* checking "free to read" reduced this to 25
+* checking "free to read and use" reduced this to 20
+
+#### getpapers
+* `-q TPS20 -a` (or `-q "TPS20" -a` or `-q 'TPS20' -a`) gave 28 hits
+* `-q TPS20` (or `-q "TPS20"` or `-q 'TPS20'`) gave 20 hits
+
+#### pygetpapers
+* all available papers 
+````
+pygetpapers -q TPS20 -n -a
+usage: pygetpapers [-h] [--config CONFIG] [-v] [-q QUERY] [-o OUTPUT] [--save_query] [-x] [-p] [-s] [-z] [--references REFERENCES] [-n]
+                   [--citations CITATIONS] [-l LOGLEVEL] [-f LOGFILE] [-k LIMIT] [-r RESTART] [-u UPDATE] [--onlyquery] [-c] [--makehtml]
+                   [--synonym] [--startdate STARTDATE] [--enddate ENDDATE] [--terms TERMS] [--api API] [--filter FILTER]
+pygetpapers: error: unrecognized arguments: -a
+````
+
+
+* default papers
+````
+(base) pm286macbook:petermr pm286$ pygetpapers -q TPS20 -n
+INFO: Final query is TPS20
+INFO: Total number of hits for the query are 28
+````
+**It appears that her default is all papers (i.e. no checks on EPMC site)**
+
+**How to get just the Open Access papers??**
+
+* quoting
+````
+(base) pm286macbook:petermr pm286$ pygetpapers -q "TPS20" -n
+INFO: Final query is TPS20
+INFO: Total number of hits for the query are 28
+(base) pm286macbook:petermr pm286$ pygetpapers -q 'TPS20' -n
+INFO: Final query is TPS20
+INFO: Total number of hits for the query are 28
+````
+Quoting appears to be optional
+
+
+
+
 
 ### suggestions for additional docs
