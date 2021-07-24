@@ -244,7 +244,7 @@ pygetpapers: error: unrecognized arguments: -a
 INFO: Final query is TPS20
 INFO: Total number of hits for the query are 28
 ````
-**It appears that her default is all papers (i.e. no checks on EPMC site)**
+**It appears that the `pygetpapers` default is all papers (i.e. no checked boxes on EPMC site)**
 
 **How to get just the Open Access papers??**
 
@@ -454,8 +454,6 @@ base) pm286macbook:petermr pm286$ more 2021_07_24_19_18_09/PMC1211283/eupmc_resu
  "journaltitle": "Genetics",
  "title": "Nonrandom Location of Temperature-Sensitive Mutants on the Linkage Map of STREPTOMYCES COELICOLOR."}
 ````
-
-### Downloading content
 
 ### Downloading content
 
