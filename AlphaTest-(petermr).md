@@ -723,8 +723,24 @@ TPS31
 
 ````
 
-### update command
+### still to test
+````
+  -z, --zip             download files from ftp endpoint if available (only eupmc supported)
+  -l LOGLEVEL, --loglevel LOGLEVEL
+  -f LOGFILE, --logfile LOGFILE
+  -k LIMIT, --limit LIMIT
+  -r RESTART, --restart RESTART
+  -u UPDATE, --update UPDATE
+  --onlyquery           Saves json file containing the result of the query in storage. (only eupmc
+  -c, --makecsv         Stores the per-document metadata as csv.
+  --makehtml            Stores the per-document metadata as html.
+  --synonym             Results contain synonyms as well.
+  --startdate STARTDATE
+  --enddate ENDDATE     Gives papers till given date. Format: YYYY-MM-DD
+  --terms TERMS         Location of the txt file which contains terms serperated by a comma which
+  --api API             API to search [eupmc, crossref,arxiv,biorxiv,medrxiv,rxivist] (default:
+  --filter FILTER       filter by key value pair (only crossref supported)
+````
 
-... more being added here ...
 
-### Suggestions for additional docs
+### Suggestions for additional documentation
