@@ -207,6 +207,7 @@ optional arguments:
 ````
 
 ### Query test
+
 * created test directory in `pygetpapers/usertests/petermr` (https://github.com/petermr/pygetpapers/usertests/petermr)
 * example queries based on terpene synthases (TPSdd) which give 10-50 hits
 * comparison with manual query on EPMC site, and `getpapers 0.4.17` and `pygetpapers`
@@ -214,6 +215,7 @@ optional arguments:
 **It's critical that `getpapers` and `pygetpapers` behave identically - currently they don't. This will confuse people badly.**
 
 #### manual query on EPMC site
+
 * TPS20 (or "TPS20" or 'TPS20') gave 28 hits
 * checking "free to read" reduced this to 25
 * checking "free to read and use" reduced this to 20
@@ -223,7 +225,9 @@ optional arguments:
 * `-q TPS20` (or `-q "TPS20"` or `-q 'TPS20'`) gave 20 hits
 
 #### pygetpapers
-* all available papers 
+
+##### all available papers 
+
 ````
 pygetpapers -q TPS20 -n -a
 usage: pygetpapers [-h] [--config CONFIG] [-v] [-q QUERY] [-o OUTPUT] [--save_query] [-x] [-p] [-s] [-z] [--references REFERENCES] [-n]
@@ -233,7 +237,8 @@ pygetpapers: error: unrecognized arguments: -a
 ````
 
 
-* default papers
+##### default papers
+
 ````
 (base) pm286macbook:petermr pm286$ pygetpapers -q TPS20 -n
 INFO: Final query is TPS20
@@ -243,7 +248,8 @@ INFO: Total number of hits for the query are 28
 
 **How to get just the Open Access papers??**
 
-* quoting appears to be optional
+##### quoting appears to be optional
+
 ````
 (base) pm286macbook:petermr pm286$ pygetpapers -q "TPS20" -n
 INFO: Final query is TPS20
@@ -281,7 +287,9 @@ These are all consistent
 ````
 (base) pm286macbook:petermr pm286$ pygetpapers -q TPS30 
 ````
+
 This should download metadata only, into a computed subdirectory.
+
 ````
 INFO: Final query is TPS30
 INFO: Total Hits are 18
@@ -312,7 +320,9 @@ WARNING: pdf url not found for paper 15
 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:06<00:00,  2.37it/s]
 (base) pm286macbook:petermr pm286$ 
 ````
-Files created:
+
+#### Files created:
+
 ````
 (base) pm286macbook:petermr pm286$ tree 2021_07_24_19_18_09
 2021_07_24_19_18_09
@@ -350,9 +360,12 @@ Files created:
 
 15 directories, 16 files
 ````
-Note:
+
+##### Note
+
 * one overall `eupmc_results.json` and 15 directories, each with an individual `eupmc_result.json`
 * typical metadata `eupmc_result.json` (split after commas):
+
 ````
 base) pm286macbook:petermr pm286$ more 2021_07_24_19_18_09/PMC1211283/eupmc_result.json 
 {"downloaded": false,
@@ -441,12 +454,16 @@ base) pm286macbook:petermr pm286$ more 2021_07_24_19_18_09/PMC1211283/eupmc_resu
  "journaltitle": "Genetics",
  "title": "Nonrandom Location of Temperature-Sensitive Mutants on the Linkage Map of STREPTOMYCES COELICOLOR."}
 ````
-### Downloading content:
+
+### Downloading content
+
 ````
 21 directories, 55 files
 base) pm286macbook:petermr pm286$ pygetpapers -q TPS30 -o 2021_07_24_19_18_09/ -x -p -s --save_query
 ````
-are all the messages correct? PDF *is* supported
+
+**are all the messages correct? PDF *is* supported.**
+
 ````
 -bash: syntax error near unexpected token `pm286macbook:petermr'
 (base) pm286macbook:petermr pm286$ WARNING: Pdf is not supported for this api
@@ -513,7 +530,9 @@ are all the messages correct? PDF *is* supported
 -bash: 7%: command not found
 (base) pm286macbook:petermr pm286$  13%|█████████
 ````
+
 #### files created/downloaded
+
 ````
 pm286macbook:petermr pm286$ tree | more
 .
@@ -594,11 +613,15 @@ pm286macbook:petermr pm286$ tree | more
 │   └── saved_config.ini
 └── README.md
 ````
-NOTE: some files do not have PDFs, or supplementary files
-NOTE: the naming/numbering of supplementary files is publisher-dependent.
+#### Notes
+
+* some files do not have PDFs, or supplementary files
+* the naming/numbering of supplementary files is publisher-dependent.
 
 ### config/query files
+
 The `--save_query` created a `saved_config.ini` file, containing:
+
 ````
 more 2021_07_24_19_18_09/saved_config.ini 
 [SAVED]
