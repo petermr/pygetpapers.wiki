@@ -206,7 +206,7 @@ optional arguments:
   --filter FILTER       filter by key value pair (only crossref supported)
 ````
 
-### tests
+### Query test
 * created test directory in `pygetpapers/usertests/petermr` (https://github.com/petermr/pygetpapers/usertests/petermr)
 * example queries based on terpene synthases (TPSdd) which give 10-50 hits
 * comparison with manual query on EPMC site, and `getpapers 0.4.17` and `pygetpapers`
@@ -243,7 +243,7 @@ INFO: Total number of hits for the query are 28
 
 **How to get just the Open Access papers??**
 
-* quoting
+* quoting appears to be optional
 ````
 (base) pm286macbook:petermr pm286$ pygetpapers -q "TPS20" -n
 INFO: Final query is TPS20
@@ -252,7 +252,30 @@ INFO: Total number of hits for the query are 28
 INFO: Final query is TPS20
 INFO: Total number of hits for the query are 28
 ````
-Quoting appears to be optional
+
+#### booleans
+````
+(base) pm286macbook:petermr pm286$ pygetpapers -q 'TPS20' -n
+INFO: Final query is TPS20
+INFO: Total number of hits for the query are 28
+(base) pm286macbook:petermr pm286$ pygetpapers -q '(TPS20) and (TPS21)' -n
+INFO: Final query is (TPS20) and (TPS21)
+INFO: Total number of hits for the query are 9
+(base) pm286macbook:petermr pm286$ pygetpapers -q '(TPS20) NOT (TPS21)' -n
+INFO: Final query is (TPS20) NOT (TPS21)
+INFO: Total number of hits for the query are 19
+(base) pm286macbook:petermr pm286$ pygetpapers -q '(TPS20) OR (TPS21)' -n
+INFO: Final query is (TPS20) OR (TPS21)
+INFO: Total number of hits for the query are 106
+(base) pm286macbook:petermr pm286$ pygetpapers -q '(TPS21)' -n
+INFO: Final query is (TPS21)
+INFO: Total number of hits for the query are 87
+(base) pm286macbook:petermr pm286$ pygetpapers -q '(TPS21) NOT (TPS20)' -n
+INFO: Final query is (TPS21) NOT (TPS20)
+INFO: Total number of hits for the query are 78
+````
+These are all consistent
+
 
 
 
