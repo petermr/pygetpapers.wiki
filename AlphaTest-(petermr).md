@@ -653,5 +653,8 @@ api = eupmc
 filter = None
 ````
 
+### update command
 
-### suggestions for additional docs
+... more being added here ...
+
+### Suggestions for additional docs
