@@ -10,6 +10,7 @@ Note: pygetpapers is well presented. This report is written with the future poss
 * Python 3.8 (as 3.9 is incompatible with `PyCharm`)
 
 ## strategy
+* philosophy: acceptance test combined with academic review
 * to comment on the documentation
 * to install the system
 * to test a given query+download on all supported repos
