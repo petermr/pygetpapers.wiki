@@ -276,9 +276,359 @@ INFO: Total number of hits for the query are 78
 ````
 These are all consistent
 
+### saving files
 
+````
+(base) pm286macbook:petermr pm286$ pygetpapers -q TPS30 
+````
+This should download metadata only, into a computed subdirectory.
+````
+INFO: Final query is TPS30
+INFO: Total Hits are 18
+WARNING: Could not find more papers
+0it [00:00, ?it/s]WARNING: Keywords not found for paper 4
+WARNING: Keywords not found for paper 5
+WARNING: Keywords not found for paper 10
+WARNING: html url not found for paper 11
+WARNING: Keywords not found for paper 11
+WARNING: pdf url not found for paper 11
+WARNING: html url not found for paper 12
+WARNING: Keywords not found for paper 12
+WARNING: pdf url not found for paper 12
+WARNING: html url not found for paper 13
+WARNING: Abstract not found for paper 13
+WARNING: Keywords not found for paper 13
+WARNING: pdf url not found for paper 13
+WARNING: Author list not found for paper 13
+WARNING: html url not found for paper 14
+WARNING: Abstract not found for paper 14
+WARNING: Keywords not found for paper 14
+WARNING: pdf url not found for paper 14
+WARNING: Author list not found for paper 14
+WARNING: html url not found for paper 15
+WARNING: Keywords not found for paper 15
+WARNING: pdf url not found for paper 15
+1it [00:00, 140.17it/s]
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:06<00:00,  2.37it/s]
+(base) pm286macbook:petermr pm286$ 
+````
+Files created:
+````
+(base) pm286macbook:petermr pm286$ tree 2021_07_24_19_18_09
+2021_07_24_19_18_09
+├── PMC1211283
+│   └── eupmc_result.json
+├── PMC1211284
+│   └── eupmc_result.json
+├── PMC212153
+│   └── eupmc_result.json
+├── PMC214377
+│   └── eupmc_result.json
+├── PMC3268506
+│   └── eupmc_result.json
+├── PMC4457800
+│   └── eupmc_result.json
+├── PMC5122590
+│   └── eupmc_result.json
+├── PMC5161391
+│   └── eupmc_result.json
+├── PMC5655044
+│   └── eupmc_result.json
+├── PMC6266747
+│   └── eupmc_result.json
+├── PMC6742361
+│   └── eupmc_result.json
+├── PMC7305226
+│   └── eupmc_result.json
+├── PMC7600171
+│   └── eupmc_result.json
+├── PMC8036305
+│   └── eupmc_result.json
+├── PMC8201348
+│   └── eupmc_result.json
+└── eupmc_results.json
 
+15 directories, 16 files
+````
+Note:
+* one overall `eupmc_results.json` and 15 directories, each with an individual `eupmc_result.json`
+* typical metadata `eupmc_result.json` (split after commas):
+````
+base) pm286macbook:petermr pm286$ more 2021_07_24_19_18_09/PMC1211283/eupmc_result.json 
+{"downloaded": false,
+ "htmlmade": false,
+ "full": {"id": "17248343",
+ "source": "MED",
+ "pmid": "17248343",
+ "pmcid": "PMC1211283",
+ "fullTextIdList": {"fullTextId": "PMC1211283"},
+ "title": "Nonrandom Location of Temperature-Sensitive Mutants on the Linkage Map of STREPTOMYCES COELICOLOR.",
+ "authorString": "Hopwood DA.",
+ "authorList": {"author": {"fullName": "Hopwood DA",
+ "firstName": "D A",
+ "lastName": "Hopwood",
+ "initials": "DA",
+ "authorAffiliationDetailsList": {"authorAffiliation": {"affiliation": "Department of Genetics,
+ University of Glasgow,
+ Glasgow,
+ Scotland."}}}},
+ "journalInfo": {"issue": "5",
+ "volume": "54",
+ "journalIssueId": "1374536",
+ "dateOfPublication": "1966 Nov",
+ "monthOfPublication": "11",
+ "yearOfPublication": "1966",
+ "printPublicationDate": "1966-11-01",
+ "journal": {"title": "Genetics",
+ "ISOAbbreviation": "Genetics",
+ "medlineAbbreviation": "Genetics",
+ "NLMid": "0374636",
+ "ISSN": "0016-6731",
+ "ESSN": "1943-2631"}},
+ "pubYear": "1966",
+ "pageInfo": "1169-1176",
+ "affiliation": "Department of Genetics,
+ University of Glasgow,
+ Glasgow,
+ Scotland.",
+ "publicationStatus": "ppublish",
+ "language": "eng",
+ "pubModel": "Print",
+ "pubTypeList": {"pubType": ["research-article",
+ "Journal Article"]},
+ "fullTextUrlList": {"fullTextUrl": [{"availability": "Free",
+ "availabilityCode": "F",
+ "documentStyle": "html",
+ "site": "PubMedCentral",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/17248343/?tool=EBI"},
+ {"availability": "Free",
+ "availabilityCode": "F",
+ "documentStyle": "pdf",
+ "site": "PubMedCentral",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/17248343/pdf/?tool=EBI"},
+ {"availability": "Free",
+ "availabilityCode": "F",
+ "documentStyle": "html",
+ "site": "Europe_PMC",
+ "url": "https://europepmc.org/articles/PMC1211283"},
+ {"availability": "Free",
+ "availabilityCode": "F",
+ "documentStyle": "pdf",
+ "site": "Europe_PMC",
+ "url": "https://europepmc.org/articles/PMC1211283?pdf=render"}]},
+ "isOpenAccess": "N",
+ "inEPMC": "Y",
+ "inPMC": "Y",
+ "hasPDF": "Y",
+ "hasBook": "N",
+ "hasSuppl": "N",
+ "citedByCount": "7",
+ "hasData": "N",
+ "hasReferences": "Y",
+ "hasTextMinedTerms": "Y",
+ "hasDbCrossReferences": "N",
+ "hasLabsLinks": "N",
+ "authMan": "N",
+ "epmcAuthMan": "N",
+ "nihAuthMan": "N",
+ "hasTMAccessionNumbers": "N",
+ "dateOfCompletion": "2010-06-28",
+ "dateOfCreation": "1966-11-01",
+ "firstIndexDate": "2010-09-16",
+ "fullTextReceivedDate": "2020-07-09",
+ "dateOfRevision": "2018-11-13",
+ "firstPublicationDate": "1966-11-01"},
+ "journaltitle": "Genetics",
+ "title": "Nonrandom Location of Temperature-Sensitive Mutants on the Linkage Map of STREPTOMYCES COELICOLOR."}
+````
+### Downloading content:
+````
+21 directories, 55 files
+base) pm286macbook:petermr pm286$ pygetpapers -q TPS30 -o 2021_07_24_19_18_09/ -x -p -s --save_query
+````
+are all the messages correct? PDF *is* supported
+````
+-bash: syntax error near unexpected token `pm286macbook:petermr'
+(base) pm286macbook:petermr pm286$ WARNING: Pdf is not supported for this api
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ INFO: Final query is TPS30
+-bash: INFO:: command not found
+(base) pm286macbook:petermr pm286$ INFO: Total Hits are 18
+-bash: INFO:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Could not find more papers
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ 0it [00:00, ?it/s]WARNING: Keywords not found for paper 4
+-bash: 0it: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 5
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 10
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: html url not found for paper 11
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 11
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: pdf url not found for paper 11
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: html url not found for paper 12
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 12
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: pdf url not found for paper 12
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: html url not found for paper 13
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Abstract not found for paper 13
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 13
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: pdf url not found for paper 13
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Author list not found for paper 13
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: html url not found for paper 14
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Abstract not found for paper 14
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 14
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: pdf url not found for paper 14
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Author list not found for paper 14
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: html url not found for paper 15
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: Keywords not found for paper 15
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ WARNING: pdf url not found for paper 15
+-bash: WARNING:: command not found
+(base) pm286macbook:petermr pm286$ 1it [00:00, 189.82it/s]
+-bash: 1it: command not found
+(base) pm286macbook:petermr pm286$ INFO: Saving XML files to /Users/pm286/workspace/pygetpapers/usertests/petermr/2021_07_24_19_18_09/*/fulltext.xml
+-bash: INFO:: command not found
+(base) pm286macbook:petermr pm286$   0%|                                                                                                                      | 0/15 [00:00<?, ?it/s]WARNING: supplementary files not found for PMC7600171
+-bash: syntax error near unexpected token `|'
+(base) pm286macbook:petermr pm286$   7%|███████▎                                                                                                      | 1/15 [00:02<00:41,  2.96s/it]INFO: Wrote supplementary files for supplementary
+-bash: ███████▎: command not found
+-bash: 00:41,: No such file or directory
+-bash: 7%: command not found
+(base) pm286macbook:petermr pm286$  13%|█████████
+````
+#### files created/downloaded
+````
+pm286macbook:petermr pm286$ tree | more
+.
+├── 2021_07_24_19_18_09
+│   ├── PMC1211283
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC1211284
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC212153
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC214377
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC3268506
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC4457800
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   ├── fulltext.xml
+│   │   └── supplementaryfiles
+│   │       ├── pone.0128808.s001.xls
+│   │       ├── pone.0128808.s002.xls
+│   │       ├── pone.0128808.s003.xls
+│   │       ├── pone.0128808.s004.xls
+│   │       └── pone.0128808.s005.xls
+│   ├── PMC5122590
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   ├── fulltext.xml
+│   │   └── supplementaryfiles
+│   │       └── Data_Sheet_1.pdf
+│   ├── PMC5161391
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   └── fulltext.xml
+│   ├── PMC5655044
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   ├── fulltext.xml
+│   │   └── supplementaryfiles
+│   │       ├── AAC.00959-17_zac011176606s1.pdf
+│   │       └── supp_61_11_e00959-17__index.html
+│   ├── PMC6266747
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   └── fulltext.xml
+│   ├── PMC6742361
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   ├── fulltext.xml
+│   │   └── supplementaryfiles
+│   │       ├── pone.0222363.s001.tif
+│   │       ├── pone.0222363.s002.txt
+│   │       └── pone.0222363.s003.tsv
+│   ├── PMC7305226
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   ├── fulltext.xml
+│   │   └── supplementaryfiles
+│   │       └── 41598_2020_66866_MOESM1_ESM.pdf
+│   ├── PMC7600171
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   └── fulltext.xml
+│   ├── PMC8036305
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   └── fulltext.xml
+│   ├── PMC8201348
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.pdf
+│   │   └── fulltext.xml
+│   ├── eupmc_results.json
+│   └── saved_config.ini
+└── README.md
+````
+NOTE: some files do not have PDFs, or supplementary files
+NOTE: the naming/numbering of supplementary files is publisher-dependent.
 
+### config/query files
+The `--save_query` created a `saved_config.ini` file, containing:
+````
+more 2021_07_24_19_18_09/saved_config.ini 
+[SAVED]
+config = None
+version = False
+query = TPS30
+output = 2021_07_24_19_18_09/
+save_query = True
+xml = True
+pdf = True
+supp = True
+zip = False
+references = False
+noexecute = False
+citations = False
+loglevel = info
+logfile = False
+limit = 100
+restart = False
+update = False
+onlyquery = False
+makecsv = False
+makehtml = False
+synonym = False
+startdate = False
+enddate = False
+terms = False
+api = eupmc
+filter = None
+````
 
 
 ### suggestions for additional docs
