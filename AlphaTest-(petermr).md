@@ -652,6 +652,76 @@ terms = False
 api = eupmc
 filter = None
 ````
+### references and citations
+I am not familiar with most of these sources so only used `MED`
+````
+pm286macbook:petermr pm286$ pygetpapers -q TPS31 -o TPS31 --references MED --citations MED 
+INFO: Final query is TPS31
+INFO: Total Hits are 11
+WARNING: Could not find more papers
+0it [00:00, ?it/s]WARNING: html url not found for paper 1
+WARNING: pdf url not found for paper 1
+WARNING: Keywords not found for paper 5
+WARNING: html url not found for paper 6
+WARNING: pdf url not found for paper 6
+WARNING: Keywords not found for paper 10
+WARNING: Keywords not found for paper 11
+1it [00:00, 205.22it/s]
+````
+
+#### outputs
+````
+tree TPS31
+TPS31
+├── PMC3193516
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC3997964
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC4457800
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC5122590
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC5378189
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC6360234
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC7049213
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC7214349
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC7304153
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC7422722
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+├── PMC8002989
+│   ├── citation.xml
+│   ├── eupmc_result.json
+│   └── references.xml
+└── eupmc_results.json
+
+11 directories, 34 files
+
+````
 
 ### update command
 
