@@ -29,7 +29,8 @@ We are working on integrating `pygetpapers` into Jupyter Notebooks so complex wo
 
 ## Can `pygetpapers` be run as a server?
 
-It is not currently packaged as a server, but we are prototyping Cloud solutions and adding it to ?[ForgetName]?
+It is not currently packaged as a server (although this shouldn't be difficult), but we are exploring Cloud solutions such as Binder or Google Colab.
+
 
 ## What resource problems does `pygetpapers` have?
 
