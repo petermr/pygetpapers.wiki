@@ -273,3 +273,55 @@ INFO: Total number of hits for the query are 2251
 
 NOTE: the hits should add up, but the discrepancy is probably missing date metadata.
 
+### simulated user problems
+* no hits
+````
+pygetpapers -q 'TPS999' -n 
+INFO: Final query is TPS999
+INFO: Total number of hits for the query are 0
+````
+(`getpapers would fail`)
+* broad query
+````
+pygetpapers -q 'method' -n 
+INFO: Final query is method
+INFO: Total number of hits for the query are 6387597
+````
+(The defaults for `--limit` would catch this before it downloaded for 2 months.)
+* garbage characters
+````
+pygetpapers -q '@$%^^' -n 
+INFO: Final query is @$%^^
+INFO: Total number of hits for the query are 0
+````
+* bad parameters
+````
+pygetpapers -q 'TPS' --limit -10  
+INFO: Final query is TPS
+1it [00:00, 2462.89it/s]
+0it [00:00, ?it/s]
+````
+? is this an escape sequence? should give an error.
+* repeated parameters
+````
+pygetpapers -q 'TPS' -q 'Lantana' --limit 5 -o TPSX  
+INFO: Final query is Lantana
+INFO: Total Hits are 1912
+0it [00:00, ?it/s]WARNING: html url not found for paper 1
+````
+First query ignored??
+````
+pygetpapers -q 'TPS' -q 'Lantana' --limit 5 --limit 10 -o TPSX  
+INFO: Final query is Lantana
+INFO: Total Hits are 1912
+0it [00:00, ?it/s]WARNING: html url not found for paper 1
+WARNING: pdf url not found for paper 1
+WARNING: Keywords not found for paper 2
+WARNING: Keywords not found for paper 3
+WARNING: Author list not found for paper 5
+WARNING: Author list not found for paper 8
+WARNING: Keywords not found for paper 9
+````
+appears to ignore earlier repeated args.
+
+
