@@ -192,4 +192,24 @@ gives
 │   ├── eupmc_results.json
 │   └── europe_pmc.csv
 ````
+"fulltext.csv"  contents:
+````
+more TPS32/PMC8168065/fulltext.csv
+,Info_By_EuropePMC_Api
+downloaded,True
+htmlmade,False
+full,"{'id': '33556995', 'source': 'MED', 'pmid': '33556995', 'pmcid': 'PMC8168065', 'fullTextIdList': {'fullTextId': 'PMC8168065'}, 'doi': '10.1002/jmrs.456', 'title': 'The cognitive and perceptual processes that affect observer performance in lung cancer detection: a scoping review.', 'authorString': 'Van De Luecht MR, Reed WM.', 'authorList': {'author': [{'fullName': 'Van De Luecht MR', 'firstName': 'Monica-Rose', 'lastName': 'Van De Luecht', 'initials': 'MR', 'authorId': {'@type': 'ORCID', '#text': '0000-0002-1168-3199'}, 'authorAffiliationDetailsList': {'authorAffiliation': {'affiliation': 'Discipline of Medical Imaging Science, Faculty of Medicine and Health, Sydney School of Health Sciences, The University of Sydney, Sydney, NS
+...
+````
+Seems to have a column with complete JSON metadata in. 
+* is this a good idea??
+* is `fulltext.csv` a good name (surely it's metadata)
+
+TPS32/PMC8168065/eupmc_result.html
+This file is a useful single row table of metadata
+
+TPS32/eupmc_results.html
+This is concatenated metadata but includes JSON and is unwieldly.
+
+
 
