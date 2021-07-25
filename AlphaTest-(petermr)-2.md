@@ -128,3 +128,68 @@ gives
 │   └── eupmc_results.json
 ````
 
+### csv and html
+
+Extraction of metadata as CSV or HTML
+````
+ pygetpapers -q 'TPS32' --makecsv --makehtml -k 100 -x -o TPS32
+````
+gives
+
+````
+├── TPS32
+│   ├── PMC3997964
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC4457800
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC5378189
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC6546838
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC6742361
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC7214349
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC7305226
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC7422722
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC7821278
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── PMC8168065
+│   │   ├── eupmc_result.html
+│   │   ├── eupmc_result.json
+│   │   ├── fulltext.csv
+│   │   └── fulltext.xml
+│   ├── eupmc_results.html
+│   ├── eupmc_results.json
+│   └── europe_pmc.csv
+````
+
