@@ -58,7 +58,7 @@ TPS30/
 
 10 directories, 11 files
 ````
-### update
+### update [PROBLEM]
 Takes the partial output of previous search (limited to 10) and increases to 100 (actually only 18 hits). I couldn't get it right.
 ````
 $ pygetpapers -q 'TPS30' --update TPS30/eupmc_results.json -k 100 -o TPS30
@@ -82,5 +82,49 @@ Don't understand error: current files:
 ls
 2021_07_24_19_18_09	README.md		TPS31			tps_terms_3.txt
 2021_07_25_18_21_12	TPS30			tps_terms_2.txt		tps_terms_50.txt
+````
+
+### log and xml
+(Cleaned `TPS31/`)
+````
+pygetpapers -q 'TPS31' --loglevel debug --logfile TPS31/logfile.txt -k 100 -x -o TPS31
+````
+gives
+````
+├── TPS31
+│   ├── PMC3193516
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC3997964
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC4457800
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC5122590
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC5378189
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC6360234
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC7049213
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC7214349
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC7304153
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC7422722
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   ├── PMC8002989
+│   │   ├── eupmc_result.json
+│   │   └── fulltext.xml
+│   └── eupmc_results.json
 ````
 
