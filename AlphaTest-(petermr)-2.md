@@ -84,7 +84,8 @@ ls
 2021_07_25_18_21_12	TPS30			tps_terms_2.txt		tps_terms_50.txt
 ````
 
-### log and xml
+### log and xml [Some problems]
+
 (Cleaned `TPS31/`)
 ````
 pygetpapers -q 'TPS31' --loglevel debug --logfile TPS31/logfile.txt -k 100 -x -o TPS31
@@ -207,9 +208,68 @@ Seems to have a column with complete JSON metadata in.
 
 TPS32/PMC8168065/eupmc_result.html
 This file is a useful single row table of metadata
+````
+
+    <!doctype html>
+    <html>
+      <head>
+          <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+          <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js">
+          </script>
+          <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.css">
+          <script type="text/javascript" src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.js"></script>
+          <style>
+          # table {
+              height: 250px;
+              overflow-y:scroll;
+          }
+          </style>
+      </head>
+      <body><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>downloaded</th>
+      <th>htmllinks</th>
+      <th>abstract</th>
+      <th>Keywords</th>
+      <th>pdflinks</th>
+      <th>journaltitle</th>
+      <th>authorinfo</th>
+      <th>title</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>PMC8168065</th>
+      <td>True</td>
+      <td><a target="_blank" href="https://europepmc.org/articles/PMC8168065">Link</a></td>
+      <td><div id="table"><h4>Introduction</h4>Early detection of malignant pulmonary nodules through screening has been shown to reduce lung cancer-related mortality by 20%. However, perceptual and cognitive factors that affect nodule detection are poorly understood. This review examines the cognitive and visual processes of various observers, with a particular focus on radiologists, during lung nodule detection.<h4>Methods</h4>Four databases (Medline, Embase, Scopus and PubMed) were searched to extract studies on eye-tracking in pulmonary nodule detection. Studies were included if they used eye-tracking to assess the search and detection of lung nodules in computed tomography or 2D radiographic imaging. Data were charted according to identified themes and synthesised using a thematic narrative approach.<h4>Results</h4>The literature search yielded 25 articles and five themes were discovered: 1 - functional visual field and satisfaction of search, 2 - expert search patterns, 3 - error classification through dwell time, 4 - the impact of the viewing environment and 5 - the effect of prevalence expectation on search. Functional visual field reduced to 2.7° in 3D imaging compared to 5° in 2D radiographs. Although gr(base) ....
+````
 
 TPS32/eupmc_results.html
 This is concatenated metadata but includes JSON and is unwieldly.
 
+### dates
+no dates
 
+````
+$ pygetpapers -q 'TPS' -n 
+INFO: Final query is TPS
+INFO: Total number of hits for the query are 19509
+````
+start
+````
+pygetpapers -q 'TPS' --startdate 2019-01-01 -n 
+INFO: Final query is (TPS) AND (FIRST_PDATE:[2019-01-01 TO 2021-07-25])
+INFO: Total number of hits for the query are 6277
+````
+end
+````
+$ pygetpapers -q 'TPS' --enddate 2018-12-31 -n 
+INFO: Final query is (TPS) AND (FIRST_PDATE:[TO 2018-12-31])
+INFO: Total number of hits for the query are 2251
+````
+
+NOTE: the hits should add up, but the discrepancy is probably missing date metadata.
 
