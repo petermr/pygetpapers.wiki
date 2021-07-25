@@ -35,6 +35,8 @@ It is not currently packaged as a server, but we are prototyping Cloud solutions
 
 * `pygetpapers` is generally embarrassingly parallel. The main resource is bandwidth and remote server capacity. Several jobs can be run simultaneously , e.g. by division by publication-date slices. The main concern is not to overload the remote server, creating a denial of service so be careful.
 * downloaded files can be quite large (e.g. 20+MB PDFs) so 10_000 files might take 50 GB. 
+* malformed queries in `getpapers` could cause problems; not sure if this is true for `pygetpapers`.
+
 
 
 
