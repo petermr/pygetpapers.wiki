@@ -68,13 +68,57 @@ more tps_terms_2.txt
 TPS1,TPS2
 ````
 
-Example: find all papers on essential oils with either TPS1 or TPS2 
+### Example
+
+Find all papers on essential oils with either TPS1 or TPS2 
 ````
 pygetpapers -q '"essential oil"' --term tps_terms_2.txt -n
 INFO: Final query is ("essential oil" AND (TPS1 OR TPS2
 ))
 INFO: Total number of hits for the query are 21
 ````
+Ignoring the formatting this is the query we want. We can use larger lists:
+````
+pygetpapers -q 'methods' --terms tps_terms_50.txt -n
+INFO: Final query is (methods AND (TPS1 OR TPS2 OR TPS3 OR TPS4 OR TPS5 OR TPS6 OR TPS7 OR TPS8 OR TPS9 OR TPS10 OR 
+TPS11 OR TPS12 OR TPS13 OR TPS14 OR TPS15 OR TPS16 OR TPS17 OR TPS18 OR TPS19 OR TPS20 OR 
+TPS21 OR TPS22 OR TPS23 OR TPS24 OR TPS25 OR TPS26 OR TPS27 OR TPS28 OR TPS29 OR TPS30 OR 
+TPS31 OR TPS32 OR TPS33 OR TPS34 OR TPS35 OR TPS36 OR TPS37 OR TPS38 OR TPS39 OR TPS40 OR 
+TPS41 OR TPS42 OR TPS43 OR TPS44 OR TPS45 OR TPS46 OR TPS47 OR TPS48 OR TPS49 OR TPS50
+))
+INFO: Total number of hits for the query are 1442
+````
+We have concatenated 50 terms successfully.
+
+### problems
+* EPMC does not see to detect some malformed queries:
+````
+pygetpapers -q '(TPS1 OR TPS2)' -n
+INFO: Final query is (TPS1 OR TPS2)
+INFO: Total number of hits for the query are 1283
+$ pygetpapers -q '((TPS1 OR TPS2)' -n
+INFO: Final query is ((TPS1 OR TPS2)
+INFO: Total number of hits for the query are 392
+ 
+````
+I have checked on the EPMC site and this is a real effect - a malformed query gives the wrong result. Therefore it's critical to make sure queries are syntactically correct.
+
+````
+pygetpapers -q '(TPS1 OR TPS2 OR)' -n
+INFO: Final query is (TPS1 OR TPS2 OR)
+INFO: Total number of hits for the query are 392
+````
+The hanging `OR` gives a similar problem.
+
+#### conclusion
+`--term` is a great development but needs slight adjustment:
+* chained `OR`s often do not need a query, so `--term` should create a complete
+* spurious commas will create an incorrect query
+* multiple files would be valuable `--term file1.txt file2.txt` would `OR` them
+* how to include `AND` and `NOT` logic?
+
+
+
 
  
 
