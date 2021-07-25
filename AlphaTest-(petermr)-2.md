@@ -23,6 +23,7 @@ Not covered in first alphatest
 not easily testable (need some pointers to PMCIDs)
 
 ### -k LIMIT
+````
 pygetpapers -q 'TPS30' -k 10 -o TPS30
 INFO: Final query is TPS30
 INFO: Total Hits are 18
