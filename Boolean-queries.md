@@ -62,9 +62,8 @@ A quick partial solution to this problem is to make list of what we want and wha
 -q QUERY --terms TERMFILE 
 ````
 
-The termfile is a comma-separated list, e.g 
+The termfile is a comma-separated list, e.g `tps_terms_2.txt` contains: 
 ````
-more tps_terms_2.txt 
 TPS1,TPS2
 ````
 
