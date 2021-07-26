@@ -12,7 +12,7 @@ OR JOURNAL:"Lond J Med" OR JOURNAL:"Prov Med Surg J" OR JOURNAL:"Prov Med J Retr
 OR JOURNAL:"Prov Med Surg J (1840)" OR JOURNAL:"Assoc Med J") AND (PUB_TYPE:"Journal Article" 
 OR PUB_TYPE:"article-commentary" OR PUB_TYPE:"research-article" OR PUB_TYPE:"protocol" 
 OR PUB_TYPE:"rapid-communication" OR PUB_TYPE:"product-review")
-```
+````
 
 But even this is limited; there is no NOT function in the query builder (as far as I know)
 
