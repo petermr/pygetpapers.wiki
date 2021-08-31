@@ -2,16 +2,17 @@ We plan to submit a paper to J. Open Source Software. This is free, and emphasiz
 
 https://joss.readthedocs.io/en/latest/submitting.html
 
-````
-Submitting a paper to JOSS
+
+# Submitting a paper to JOSS
 If you’ve already developed a fully featured research code, released it under an OSI-approved license, and written good documentation and tests, then we expect that it should take perhaps an hour or two to prepare and submit your paper to JOSS. But please read these instructions carefully for a streamlined submission.
 
-Submission requirements
-The software must be open source as per the OSI definition.
-The software must have an obvious research application.
-You must be a major contributor to the software you are submitting.
-Your paper must not focus on new research results accomplished with the software.
-Your paper (paper.md and BibTeX files, plus any figures) must be hosted in a Git-based repository together with your software (although they may be in a short-lived branch which is never merged with the default).
+## Submission requirements
+* The software must be open source as per the OSI definition.
+* The software must have an obvious research application.
+* You must be a major contributor to the software you are submitting.
+* Your paper must not focus on new research results accomplished with the software.
+* Your paper (paper.md and BibTeX files, plus any figures) must be hosted in a Git-based repository together with your software (although they may be in a short-lived branch which is never merged with the default).
+
 In addition, the software associated with your submission must:
 
 Be stored in a repository that can be cloned without registration.
