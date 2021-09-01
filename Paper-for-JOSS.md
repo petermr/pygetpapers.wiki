@@ -1,3 +1,4 @@
+# JOSS
 We plan to submit a paper to J. Open Source Software. This is free, and emphasizes running, tested, code. Here's what they want:
 
 https://joss.readthedocs.io/en/latest/submitting.html
@@ -15,11 +16,12 @@ If you’ve already developed a fully featured research code, released it under 
 
 In addition, the software associated with your submission must:
 
-Be stored in a repository that can be cloned without registration.
-Be stored in a repository that is browsable online without registration.
-Have an issue tracker that is readable without registration.
-Permit individuals to create issues/file tickets against your repository.
-What we mean by research software
+* Be stored in a repository that can be cloned without registration.
+* Be stored in a repository that is browsable online without registration.
+* Have an issue tracker that is readable without registration.
+* Permit individuals to create issues/file tickets against your repository.
+
+## What we mean by research software
 JOSS publishes articles about research software. This definition includes software that: solves complex modeling problems in a scientific context (physics, mathematics, biology, medicine, social science, neuroscience, engineering); supports the functioning of research instruments or the execution of research experiments; extracts knowledge from large data sets; offers a mathematical library, or similar. While useful for many areas of research, pre-trained machine learning models are not in-scope for JOSS.
 
 Substantial scholarly effort
@@ -311,4 +313,10 @@ Please write admin@theoj.org with confidential matters such as retraction reques
 In case of a name change, the DOI will be unchanged and the paper will be updated without publishing a correction notice or notifying co-authors.
 
 JOSS will also update CrossRef metadata.
-````
+
+## References and alternatives
+* Paperbot
+This is an important recent paper/tool and we should make sure we refer to it and also that we are doing something different.
+ 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6345070/
+
