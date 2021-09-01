@@ -315,6 +315,18 @@ In case of a name change, the DOI will be unchanged and the paper will be update
 JOSS will also update CrossRef metadata.
 
 ## References and alternatives
+
+* Paperbot This is a 5-year old tool and we should make sure we refer to it and also that we are doing something different.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6345070/
+
+* PaperScraper https://github.com/NLPatVCU/PaperScraper/
+
+* review 2016 DLib https://www.dlib.org/dlib/september16/meschemoser/09meschenmoser.html
+
+* https://pypi.org/project/scholarly/#description
+scrapes Google Scholar with their permission.
+
+
 * RS-U and PM-R (I had forgotten this!)
 [14]	R. Smith Unna and P. Murray Rust. The ContentMine Scraping Stack: Literature-scale Content Mining with Community-maintained Collections of Declarative Scrapers. D-Lib Magazine, 20 (11): 12, 2014. http://doi.org/10.1045/november14-smith-unna
 This legitimizes us even more.
