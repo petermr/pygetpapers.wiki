@@ -316,7 +316,14 @@ JOSS will also update CrossRef metadata.
 
 ## References and alternatives
 * Paperbot
-This is an important recent paper/tool and we should make sure we refer to it and also that we are doing something different.
+This is a 5-year old tool and we should make sure we refer to it and also that we are doing something different.
  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6345070/
+
+* PaperScraper
+https://github.com/NLPatVCU/PaperScraper/
+
+* review 2016 DLib
+https://www.dlib.org/dlib/september16/meschenmoser/09meschenmoser.html
+
 
