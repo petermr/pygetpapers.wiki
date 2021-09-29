@@ -4,8 +4,7 @@ To add a new repository, clone the repo and cd into the directory pygetpapers. T
 
 Following is an example config
 
-'''
-[europe_pmc]
+'''[europe_pmc]
 posturl=https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST
 citationurl=https://www.ebi.ac.uk/europepmc/webservices/rest/{source}/{pmcid}/citations?page=1&pageSize=1000&format=xml
 referencesurl=https://www.ebi.ac.uk/europepmc/webservices/rest/{source}/{pmcid}/references?page=1&pageSize=1000&format=xml
@@ -30,7 +29,7 @@ It is necessary to have three functions in particular.
 3) update
 
 Following is an example implementation.
- '''def update(
+''' def update(
         self,
         args
     ):
