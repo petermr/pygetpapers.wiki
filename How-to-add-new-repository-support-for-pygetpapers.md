@@ -4,7 +4,8 @@ To add a new repository, clone the repo and cd into the directory pygetpapers. T
 
 Following is an example config
 
-'''[europe_pmc]
+```
+[europe_pmc]
 posturl=https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST
 citationurl=https://www.ebi.ac.uk/europepmc/webservices/rest/{source}/{pmcid}/citations?page=1&pageSize=1000&format=xml
 referencesurl=https://www.ebi.ac.uk/europepmc/webservices/rest/{source}/{pmcid}/references?page=1&pageSize=1000&format=xml
@@ -18,7 +19,7 @@ restart=SUPPORTED
 class_name=EuropePmc
 library_name= europe_pmc
 features_not_supported = ["filter",]
-'''
+```
 
 After this, in the repo class, ensure that you can request scientific papers, download them and do post-processing on them. There are multiple functions in the class download_tools which can help you with the same. I suggest looking at previously configured repos for the same. 
 
@@ -29,7 +30,8 @@ It is necessary to have three functions in particular.
 3) update
 
 Following is an example implementation.
-''' def update(
+``` 
+    def update(
         self,
         args
     ):
@@ -102,7 +104,9 @@ Following is an example implementation.
         )
         self.download_tools.make_json_files_for_paper(
             result_dict[NEW_RESULTS], updated_dict=result_dict[UPDATED_DICT], key_in_dict=DOI, name_of_file=CROSSREF_RESULTS
-        )'''
+        )
+
+```
 
 The class ApiPlugger looks for these functions along with the config file to serve the API on the cli.
 
