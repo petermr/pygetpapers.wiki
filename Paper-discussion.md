@@ -1,0 +1,1 @@
+pygetpapers is a command-line interface for searching a range of repositories and downloading metadata, supplemental, and fulltext data automatically in bulk.
